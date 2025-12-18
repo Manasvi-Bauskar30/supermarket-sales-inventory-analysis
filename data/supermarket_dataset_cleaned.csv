@@ -1,0 +1,414 @@
+InvoiceID,Branch,City,CustomerType,Gender,ProductLine,UnitPrice,Quantity,Tax,Sales,Date,Time,Payment,COGS,GrossMarginPct,GrossIncome,Rating,CalculatedSales,Month,MonthNumber,Hour,HighValueSale,DayName,Weekend
+744-02-5987,Alex,Yangon,Member,Male,Home and lifestyle,78.38,6,23.514,493.794,10/01/2019,-09:44:00,Ewallet,470.28,4.761904762,23.514,6,470.28,October,10,14,Normal,Tuesday,0
+268-27-6179,Cairo,Mandalay,Member,Female,Fashion accessories,56.47,8,22.588,474.348,09/03/2019,-09:03:00,Ewallet,451.76,4.761904762,22.588,7,451.76,September,9,14,Normal,Tuesday,0
+468-01-2051,Cairo,Mandalay,Normal,Male,Food and beverages,62.08,7,21.728,456.288,06/03/2019,-10:14:00,Ewallet,434.56,4.761904762,21.728,5,434.56,June,6,13,Normal,Monday,0
+401-09-4232,Giza,Naypyitaw,Member,Male,Home and lifestyle,86.69,5,21.6725,455.1225,11/02/2019,-05:22:00,Ewallet,433.45,4.761904762,21.6725,9,433.45,November,11,18,Normal,Saturday,1
+252-56-2699,Alex,Yangon,Member,Female,Food and beverages,43.19,10,21.595,453.495,07/02/2019,-07:12:00,Ewallet,431.9,4.761904762,21.595,8,431.9,July,7,16,Normal,Tuesday,0
+845-51-0542,Cairo,Mandalay,Member,Male,Food and beverages,46.55,9,20.9475,439.8975,02/02/2019,-08:26:00,Ewallet,418.95,4.761904762,20.9475,6,418.95,February,2,15,Normal,Saturday,1
+183-56-6882,Giza,Naypyitaw,Member,Female,Food and beverages,99.42,4,19.884,417.564,06/02/2019,-13:18:00,Ewallet,397.68,4.761904762,19.884,8,397.68,June,6,10,Normal,Sunday,1
+433-75-6987,Cairo,Mandalay,Member,Female,Health and beauty,55.97,7,19.5895,411.3795,05/03/2019,-04:54:00,Ewallet,391.79,4.761904762,19.5895,9,391.79,May,5,19,Normal,Friday,0
+276-54-0879,Cairo,Mandalay,Normal,Male,Sports and travel,97.74,4,19.548,410.508,12/03/2019,-04:07:00,Ewallet,390.96,4.761904762,19.548,6,390.96,December,12,19,Normal,Tuesday,0
+595-86-2894,Giza,Naypyitaw,Member,Male,Fashion accessories,96.98,4,19.396,407.316,06/02/2019,-06:40:00,Ewallet,387.92,4.761904762,19.396,9,387.92,June,6,17,Normal,Sunday,1
+266-20-6657,Giza,Naypyitaw,Member,Male,Food and beverages,55.04,7,19.264,404.544,12/03/2019,-04:21:00,Ewallet,385.28,4.761904762,19.264,5,385.28,December,12,19,Normal,Tuesday,0
+376-56-3573,Giza,Naypyitaw,Normal,Female,Fashion accessories,95.42,4,19.084,400.764,02/02/2019,-10:37:00,Ewallet,381.68,4.761904762,19.084,6,381.68,February,2,13,Normal,Saturday,1
+534-53-3526,Alex,Yangon,Normal,Female,Sports and travel,94.76,4,18.952,397.992,11/02/2019,-07:54:00,Ewallet,379.04,4.761904762,18.952,8,379.04,November,11,16,Normal,Saturday,1
+501-61-1753,Cairo,Mandalay,Normal,Female,Home and lifestyle,63.15,6,18.945,397.845,03/01/2019,-03:36:00,Ewallet,378.9,4.761904762,18.945,10,378.9,March,3,20,Normal,Friday,0
+559-98-9873,Alex,Yangon,Member,Female,Fashion accessories,53.65,7,18.7775,394.3275,10/02/2019,-11:04:00,Ewallet,375.55,4.761904762,18.7775,5,375.55,October,10,12,Normal,Wednesday,0
+731-14-2199,Alex,Yangon,Member,Female,Home and lifestyle,35.54,10,17.77,373.17,04/01/2019,-10:26:00,Ewallet,355.4,4.761904762,17.77,7,355.4,April,4,13,Normal,Monday,0
+249-42-3782,Alex,Yangon,Normal,Male,Health and beauty,70.01,5,17.5025,367.5525,03/01/2019,-12:24:00,Ewallet,350.05,4.761904762,17.5025,6,350.05,March,3,11,Normal,Friday,0
+783-09-1637,Cairo,Mandalay,Normal,Female,Sports and travel,67.43,5,16.8575,354.0075,06/03/2019,-05:47:00,Ewallet,337.15,4.761904762,16.8575,6,337.15,June,6,18,Normal,Monday,0
+598-47-9715,Giza,Naypyitaw,Normal,Male,Electronic accessories,84.07,4,16.814,353.094,07/03/2019,-07:06:00,Ewallet,336.28,4.761904762,16.814,4,336.28,July,7,16,Normal,Wednesday,0
+149-15-7606,Cairo,Mandalay,Member,Male,Sports and travel,37.32,9,16.794,352.674,06/03/2019,-08:29:00,Ewallet,335.88,4.761904762,16.794,5,335.88,June,6,15,Normal,Monday,0
+490-95-0021,Cairo,Mandalay,Member,Female,Food and beverages,33.21,10,16.605,348.705,08/01/2019,-09:35:00,Ewallet,332.1,4.761904762,16.605,6,332.1,August,8,14,Normal,Thursday,0
+374-38-5555,Cairo,Mandalay,Normal,Female,Fashion accessories,63.71,5,15.9275,334.4775,07/02/2019,-04:30:00,Ewallet,318.55,4.761904762,15.9275,8,318.55,July,7,19,Normal,Tuesday,0
+146-09-5432,Alex,Yangon,Member,Male,Food and beverages,35.04,9,15.768,331.128,09/02/2019,-04:43:00,Ewallet,315.36,4.761904762,15.768,5,315.36,September,9,19,Normal,Monday,0
+129-29-8530,Alex,Yangon,Member,Female,Sports and travel,62.62,5,15.655,328.755,10/03/2019,-04:45:00,Ewallet,313.1,4.761904762,15.655,7,313.1,October,10,19,Normal,Thursday,0
+685-64-1609,Alex,Yangon,Member,Female,Fashion accessories,30.14,10,15.07,316.47,10/02/2019,-11:32:00,Ewallet,301.4,4.761904762,15.07,9,301.4,October,10,12,Normal,Wednesday,0
+558-60-5016,Alex,Yangon,Normal,Female,Home and lifestyle,33.3,9,14.985,314.685,04/03/2019,-08:33:00,Ewallet,299.7,4.761904762,14.985,7,299.7,April,4,15,Normal,Wednesday,0
+153-58-4872,Giza,Naypyitaw,Member,Female,Food and beverages,74.89,4,14.978,314.538,01/03/2019,-08:28:00,Ewallet,299.56,4.761904762,14.978,4,299.56,January,1,15,Normal,Thursday,0
+370-96-0655,Giza,Naypyitaw,Normal,Female,Fashion accessories,49.32,6,14.796,310.716,09/01/2019,-10:14:00,Ewallet,295.92,4.761904762,14.796,7,295.92,September,9,13,Normal,Sunday,1
+647-50-1224,Alex,Yangon,Normal,Female,Fashion accessories,29.42,10,14.71,308.91,12/01/2019,-07:37:00,Ewallet,294.2,4.761904762,14.71,9,294.2,December,12,16,Normal,Sunday,1
+130-67-4723,Alex,Yangon,Member,Male,Food and beverages,48.5,6,14.55,305.55,11/01/2019,-10:03:00,Ewallet,291,4.761904762,14.55,9,291,November,11,13,Normal,Friday,0
+427-45-9297,Cairo,Mandalay,Member,Female,Home and lifestyle,40.73,7,14.2555,299.3655,12/03/2019,-12:59:00,Ewallet,285.11,4.761904762,14.2555,5,285.11,December,12,11,Normal,Tuesday,0
+720-72-2436,Alex,Yangon,Normal,Male,Food and beverages,66.52,4,13.304,279.384,02/03/2019,-05:46:00,Ewallet,266.08,4.761904762,13.304,7,266.08,February,2,18,Normal,Sunday,1
+549-59-1358,Alex,Yangon,Member,Female,Sports and travel,88.63,3,13.2945,279.1845,02/03/2019,-06:24:00,Ewallet,265.89,4.761904762,13.2945,6,265.89,February,2,17,Normal,Sunday,1
+371-85-5789,Cairo,Mandalay,Member,Female,Health and beauty,87.98,3,13.197,277.137,05/03/2019,-13:20:00,Ewallet,263.94,4.761904762,13.197,5,263.94,May,5,10,Normal,Friday,0
+641-96-3695,Giza,Naypyitaw,Member,Female,Fashion accessories,43.46,6,13.038,273.798,07/02/2019,-06:05:00,Ewallet,260.76,4.761904762,13.038,8,260.76,July,7,17,Normal,Tuesday,0
+875-46-5808,Cairo,Mandalay,Member,Male,Health and beauty,25.9,10,12.95,271.95,06/02/2019,-09:09:00,Ewallet,259,4.761904762,12.95,9,259,June,6,14,Normal,Sunday,1
+448-34-8700,Cairo,Mandalay,Member,Male,Home and lifestyle,36.91,7,12.9185,271.2885,10/02/2019,-10:09:00,Ewallet,258.37,4.761904762,12.9185,7,258.37,October,10,13,Normal,Wednesday,0
+852-82-2749,Alex,Yangon,Normal,Male,Sports and travel,64.59,4,12.918,271.278,06/01/2019,-10:25:00,Ewallet,258.36,4.761904762,12.918,9,258.36,June,6,13,Normal,Saturday,1
+307-85-2293,Cairo,Mandalay,Normal,Male,Home and lifestyle,50.28,5,12.57,263.97,07/03/2019,-10:02:00,Ewallet,251.4,4.761904762,12.57,10,251.4,July,7,13,Normal,Wednesday,0
+712-39-0363,Alex,Yangon,Member,Male,Food and beverages,41.66,6,12.498,262.458,02/01/2019,-08:36:00,Ewallet,249.96,4.761904762,12.498,6,249.96,February,2,15,Normal,Friday,0
+826-58-8051,Cairo,Mandalay,Normal,Male,Home and lifestyle,62.19,4,12.438,261.198,06/01/2019,-04:14:00,Ewallet,248.76,4.761904762,12.438,4,248.76,June,6,19,Normal,Saturday,1
+324-41-6833,Giza,Naypyitaw,Member,Female,Electronic accessories,30.2,8,12.08,253.68,03/03/2019,-04:30:00,Ewallet,241.6,4.761904762,12.08,5,241.6,March,3,19,Normal,Sunday,1
+655-07-2265,Alex,Yangon,Normal,Male,Electronic accessories,78.31,3,11.7465,246.6765,05/03/2019,-07:22:00,Ewallet,234.93,4.761904762,11.7465,5,234.93,May,5,16,Normal,Friday,0
+365-64-0515,Alex,Yangon,Member,Female,Electronic accessories,46.95,5,11.7375,246.4875,12/02/2019,-13:35:00,Ewallet,234.75,4.761904762,11.7375,7,234.75,December,12,10,Normal,Monday,0
+857-67-9057,Cairo,Mandalay,Normal,Male,Electronic accessories,22.95,10,11.475,240.975,06/02/2019,-04:40:00,Ewallet,229.5,4.761904762,11.475,8,229.5,June,6,19,Normal,Sunday,1
+256-08-8343,Alex,Yangon,Normal,Female,Home and lifestyle,56.53,4,11.306,237.426,04/03/2019,-04:12:00,Ewallet,226.12,4.761904762,11.306,6,226.12,April,4,19,Normal,Wednesday,0
+880-35-0356,Alex,Yangon,Member,Female,Sports and travel,75.2,3,11.28,236.88,05/02/2019,-12:09:00,Ewallet,225.6,4.761904762,11.28,5,225.6,May,5,11,Normal,Thursday,0
+576-31-4774,Cairo,Mandalay,Normal,Female,Health and beauty,73.41,3,11.0115,231.2415,02/03/2019,-10:50:00,Ewallet,220.23,4.761904762,11.0115,4,220.23,February,2,13,Normal,Sunday,1
+695-28-6250,Alex,Yangon,Normal,Female,Sports and travel,43.06,5,10.765,226.065,04/02/2019,-07:22:00,Ewallet,215.3,4.761904762,10.765,8,215.3,April,4,16,Normal,Tuesday,0
+209-61-0206,Alex,Yangon,Normal,Female,Home and lifestyle,42.91,5,10.7275,225.2775,05/01/2019,-06:31:00,Ewallet,214.55,4.761904762,10.7275,6,214.55,May,5,17,Normal,Wednesday,0
+749-24-1565,Alex,Yangon,Normal,Female,Health and beauty,23.03,9,10.3635,217.6335,03/01/2019,-11:58:00,Ewallet,207.27,4.761904762,10.3635,8,207.27,March,3,12,Normal,Friday,0
+662-72-2873,Alex,Yangon,Normal,Female,Food and beverages,40.94,5,10.235,214.935,06/01/2019,-10:02:00,Ewallet,204.7,4.761904762,10.235,10,204.7,June,6,13,Normal,Saturday,1
+608-04-3797,Cairo,Mandalay,Member,Female,Health and beauty,25.32,8,10.128,212.688,05/03/2019,-03:36:00,Ewallet,202.56,4.761904762,10.128,9,202.56,May,5,20,Normal,Friday,0
+471-41-2823,Giza,Naypyitaw,Normal,Male,Food and beverages,99.79,2,9.979,209.559,07/03/2019,-03:23:00,Ewallet,199.58,4.761904762,9.979,8,199.58,July,7,20,Normal,Wednesday,0
+518-17-2983,Alex,Yangon,Normal,Female,Fashion accessories,48.63,4,9.726,204.246,04/02/2019,-08:16:00,Ewallet,194.52,4.761904762,9.726,8,194.52,April,4,15,Normal,Tuesday,0
+288-62-1085,Alex,Yangon,Member,Male,Fashion accessories,38.54,5,9.635,202.335,09/01/2019,-10:26:00,Ewallet,192.7,4.761904762,9.635,6,192.7,September,9,13,Normal,Sunday,1
+674-15-9296,Alex,Yangon,Normal,Male,Sports and travel,37.14,5,9.285,194.985,08/01/2019,-10:55:00,Ewallet,185.7,4.761904762,9.285,5,185.7,August,8,13,Normal,Thursday,0
+509-10-0516,Cairo,Mandalay,Normal,Male,Home and lifestyle,45.97,4,9.194,193.074,09/02/2019,-11:58:00,Ewallet,183.88,4.761904762,9.194,5,183.88,September,9,12,Normal,Monday,0
+727-46-3608,Cairo,Mandalay,Member,Female,Food and beverages,20.01,9,9.0045,189.0945,06/02/2019,-08:13:00,Ewallet,180.09,4.761904762,9.0045,4,180.09,June,6,15,Normal,Sunday,1
+373-88-1424,Giza,Naypyitaw,Member,Male,Home and lifestyle,35.81,5,8.9525,188.0025,06/02/2019,-05:16:00,Ewallet,179.05,4.761904762,8.9525,8,179.05,June,6,18,Normal,Sunday,1
+271-77-8740,Giza,Naypyitaw,Member,Female,Sports and travel,29.22,6,8.766,184.086,01/01/2019,-12:20:00,Ewallet,175.32,4.761904762,8.766,5,175.32,January,1,11,Normal,Tuesday,0
+747-58-7183,Cairo,Mandalay,Normal,Male,Fashion accessories,57.27,3,8.5905,180.4005,09/02/2019,-03:29:00,Ewallet,171.81,4.761904762,8.5905,6,171.81,September,9,20,Normal,Monday,0
+729-09-9681,Alex,Yangon,Member,Male,Home and lifestyle,25.91,6,7.773,163.233,05/02/2019,-13:44:00,Ewallet,155.46,4.761904762,7.773,9,155.46,May,5,10,Normal,Thursday,0
+873-51-0671,Alex,Yangon,Member,Female,Sports and travel,21.98,7,7.693,161.553,10/01/2019,-07:18:00,Ewallet,153.86,4.761904762,7.693,5,153.86,October,10,16,Normal,Tuesday,0
+287-83-1405,Alex,Yangon,Normal,Male,Health and beauty,25.43,6,7.629,160.209,12/02/2019,-04:59:00,Ewallet,152.58,4.761904762,7.629,7,152.58,December,12,19,Normal,Monday,0
+510-95-6347,Cairo,Mandalay,Member,Female,Food and beverages,48.52,3,7.278,152.838,05/03/2019,-05:43:00,Ewallet,145.56,4.761904762,7.278,4,145.56,May,5,18,Normal,Friday,0
+373-14-0504,Alex,Yangon,Member,Female,Sports and travel,71.63,2,7.163,150.423,12/02/2019,-09:27:00,Ewallet,143.26,4.761904762,7.163,9,143.26,December,12,14,Normal,Monday,0
+892-05-6689,Alex,Yangon,Normal,Female,Home and lifestyle,28.32,5,7.08,148.68,11/03/2019,-10:32:00,Ewallet,141.6,4.761904762,7.08,6,141.6,November,11,13,Normal,Sunday,1
+207-73-1363,Cairo,Mandalay,Normal,Male,Health and beauty,69.51,2,6.951,145.971,01/03/2019,-11:45:00,Ewallet,139.02,4.761904762,6.951,8,139.02,January,1,12,Normal,Thursday,0
+181-94-6432,Giza,Naypyitaw,Member,Male,Fashion accessories,69.33,2,6.933,145.593,05/02/2019,-04:55:00,Ewallet,138.66,4.761904762,6.933,10,138.66,May,5,19,Normal,Thursday,0
+751-15-6198,Cairo,Mandalay,Normal,Male,Sports and travel,23.01,6,6.903,144.963,12/01/2019,-07:15:00,Ewallet,138.06,4.761904762,6.903,8,138.06,December,12,16,Normal,Sunday,1
+268-20-3585,Giza,Naypyitaw,Normal,Female,Health and beauty,13.85,9,6.2325,130.8825,04/02/2019,-11:10:00,Ewallet,124.65,4.761904762,6.2325,6,124.65,April,4,12,Normal,Tuesday,0
+816-57-2053,Alex,Yangon,Normal,Male,Sports and travel,60.87,2,6.087,127.827,09/03/2019,-11:23:00,Ewallet,121.74,4.761904762,6.087,9,121.74,September,9,12,Normal,Tuesday,0
+583-41-4548,Giza,Naypyitaw,Normal,Male,Home and lifestyle,16.67,7,5.8345,122.5245,07/02/2019,-12:24:00,Ewallet,116.69,4.761904762,5.8345,7,116.69,July,7,11,Normal,Tuesday,0
+745-74-0715,Alex,Yangon,Normal,Male,Electronic accessories,58.03,2,5.803,121.863,10/03/2019,-03:14:00,Ewallet,116.06,4.761904762,5.803,9,116.06,October,10,20,Normal,Thursday,0
+848-07-1692,Cairo,Mandalay,Normal,Female,Health and beauty,57.22,2,5.722,120.162,12/01/2019,-06:47:00,Ewallet,114.44,4.761904762,5.722,8,114.44,December,12,17,Normal,Sunday,1
+291-32-1427,Cairo,Mandalay,Member,Female,Fashion accessories,21.94,5,5.485,115.185,05/03/2019,-11:31:00,Ewallet,109.7,4.761904762,5.485,5,109.7,May,5,12,Normal,Friday,0
+642-32-2990,Alex,Yangon,Member,Female,Food and beverages,10.96,10,5.48,115.08,02/02/2019,-03:12:00,Ewallet,109.6,4.761904762,5.48,6,109.6,February,2,20,Normal,Saturday,1
+182-52-7000,Alex,Yangon,Member,Female,Sports and travel,27.04,4,5.408,113.568,01/01/2019,-03:34:00,Ewallet,108.16,4.761904762,5.408,7,108.16,January,1,20,Normal,Tuesday,0
+214-17-6927,Giza,Naypyitaw,Normal,Female,Food and beverages,16.48,6,4.944,103.824,07/02/2019,-05:37:00,Ewallet,98.88,4.761904762,4.944,10,98.88,July,7,18,Normal,Tuesday,0
+643-38-7867,Alex,Yangon,Normal,Male,Home and lifestyle,97.94,1,4.897,102.837,07/03/2019,-12:16:00,Ewallet,97.94,4.761904762,4.897,7,97.94,July,7,11,Normal,Wednesday,0
+594-34-4444,Alex,Yangon,Member,Female,Electronic accessories,97.16,1,4.858,102.018,08/03/2019,-03:22:00,Ewallet,97.16,4.761904762,4.858,7,97.16,August,8,20,Normal,Saturday,1
+434-35-9162,Cairo,Mandalay,Member,Male,Food and beverages,23.34,4,4.668,98.028,04/02/2019,-05:07:00,Ewallet,93.36,4.761904762,4.668,7,93.36,April,4,18,Normal,Tuesday,0
+478-06-7835,Alex,Yangon,Normal,Male,Fashion accessories,89.69,1,4.4845,94.1745,11/01/2019,-12:40:00,Ewallet,89.69,4.761904762,4.4845,5,89.69,November,11,11,Normal,Friday,0
+325-89-4209,Alex,Yangon,Member,Male,Food and beverages,87.9,1,4.395,92.295,05/02/2019,-04:18:00,Ewallet,87.9,4.761904762,4.395,7,87.9,May,5,19,Normal,Thursday,0
+574-57-9721,Giza,Naypyitaw,Normal,Male,Food and beverages,43.27,2,4.327,90.867,08/03/2019,-07:07:00,Ewallet,86.54,4.761904762,4.327,6,86.54,August,8,16,Normal,Saturday,1
+453-63-6187,Cairo,Mandalay,Normal,Male,Electronic accessories,27.5,3,4.125,86.625,01/03/2019,-08:20:00,Ewallet,82.5,4.761904762,4.125,6,82.5,January,1,15,Normal,Thursday,0
+319-50-3348,Cairo,Mandalay,Member,Female,Home and lifestyle,40.3,2,4.03,84.63,11/03/2019,-08:30:00,Ewallet,80.6,4.761904762,4.03,4,80.6,November,11,15,Normal,Sunday,1
+885-17-6250,Alex,Yangon,Normal,Female,Health and beauty,79.74,1,3.987,83.727,06/03/2019,-13:24:00,Ewallet,79.74,4.761904762,3.987,7,79.74,June,6,10,Normal,Monday,0
+636-98-3364,Cairo,Mandalay,Member,Female,Electronic accessories,26.26,3,3.939,82.719,02/03/2019,-11:24:00,Ewallet,78.78,4.761904762,3.939,6,78.78,February,2,12,Normal,Sunday,1
+696-90-2548,Alex,Yangon,Normal,Male,Sports and travel,25.84,3,3.876,81.396,10/03/2019,-05:05:00,Ewallet,77.52,4.761904762,3.876,7,77.52,October,10,18,Normal,Thursday,0
+400-60-7251,Alex,Yangon,Normal,Male,Home and lifestyle,74.07,1,3.7035,77.7735,10/02/2019,-11:10:00,Ewallet,74.07,4.761904762,3.7035,10,74.07,October,10,12,Normal,Wednesday,0
+239-48-4278,Alex,Yangon,Member,Male,Food and beverages,10.13,7,3.5455,74.4555,10/03/2019,-04:25:00,Ewallet,70.91,4.761904762,3.5455,8,70.91,October,10,19,Normal,Thursday,0
+220-28-1851,Alex,Yangon,Normal,Male,Home and lifestyle,34.73,2,3.473,72.933,01/03/2019,-05:46:00,Ewallet,69.46,4.761904762,3.473,10,69.46,January,1,18,Normal,Thursday,0
+549-96-4200,Giza,Naypyitaw,Member,Male,Food and beverages,17.04,4,3.408,71.568,08/03/2019,-03:45:00,Ewallet,68.16,4.761904762,3.408,7,68.16,August,8,20,Normal,Saturday,1
+232-16-2483,Giza,Naypyitaw,Member,Female,Sports and travel,68.12,1,3.406,71.526,07/01/2019,-11:32:00,Ewallet,68.12,4.761904762,3.406,7,68.12,July,7,12,Normal,Monday,0
+838-78-4295,Giza,Naypyitaw,Member,Female,Health and beauty,33.47,2,3.347,70.287,10/02/2019,-08:17:00,Ewallet,66.94,4.761904762,3.347,7,66.94,October,10,15,Normal,Wednesday,0
+821-07-3596,Giza,Naypyitaw,Normal,Female,Fashion accessories,16.45,4,3.29,69.09,07/03/2019,-09:07:00,Ewallet,65.8,4.761904762,3.29,6,65.8,July,7,14,Normal,Wednesday,0
+305-89-2768,Cairo,Mandalay,Member,Female,Home and lifestyle,21.9,3,3.285,68.985,09/01/2019,-05:17:00,Ewallet,65.7,4.761904762,3.285,5,65.7,September,9,18,Normal,Sunday,1
+351-62-0822,Cairo,Mandalay,Member,Female,Fashion accessories,14.48,4,2.896,60.816,06/02/2019,-05:53:00,Ewallet,57.92,4.761904762,2.896,4,57.92,June,6,18,Normal,Sunday,1
+226-34-0034,Cairo,Mandalay,Normal,Female,Electronic accessories,13.78,4,2.756,57.876,10/01/2019,-12:50:00,Ewallet,55.12,4.761904762,2.756,9,55.12,October,10,11,Normal,Tuesday,0
+895-66-0685,Cairo,Mandalay,Member,Male,Food and beverages,18.08,3,2.712,56.952,05/03/2019,-04:14:00,Ewallet,54.24,4.761904762,2.712,8,54.24,May,5,19,Normal,Friday,0
+676-10-2200,Cairo,Mandalay,Member,Male,Fashion accessories,53.78,1,2.689,56.469,03/02/2019,-03:47:00,Ewallet,53.78,4.761904762,2.689,5,53.78,March,3,20,Normal,Saturday,1
+238-45-6950,Cairo,Mandalay,Member,Male,Food and beverages,53.72,1,2.686,56.406,01/03/2019,-03:57:00,Ewallet,53.72,4.761904762,2.686,6,53.72,January,1,20,Normal,Thursday,0
+825-94-5922,Cairo,Mandalay,Normal,Male,Sports and travel,25.31,2,2.531,53.151,02/03/2019,-04:34:00,Ewallet,50.62,4.761904762,2.531,7,50.62,February,2,19,Normal,Sunday,1
+479-26-8945,Cairo,Mandalay,Member,Female,Sports and travel,16.49,2,1.649,34.629,05/02/2019,-12:28:00,Ewallet,32.98,4.761904762,1.649,5,32.98,May,5,11,Normal,Thursday,0
+242-55-6721,Cairo,Mandalay,Member,Female,Home and lifestyle,16.16,2,1.616,33.936,07/03/2019,-12:11:00,Ewallet,32.32,4.761904762,1.616,6,32.32,July,7,11,Normal,Wednesday,0
+573-98-8548,Giza,Naypyitaw,Member,Female,Fashion accessories,31.9,1,1.595,33.495,05/01/2019,-11:20:00,Ewallet,31.9,4.761904762,1.595,9,31.9,May,5,12,Normal,Wednesday,0
+840-76-5966,Alex,Yangon,Member,Male,Sports and travel,12.76,2,1.276,26.796,08/01/2019,-05:54:00,Ewallet,25.52,4.761904762,1.276,8,25.52,August,8,18,Normal,Thursday,0
+568-88-3448,Alex,Yangon,Normal,Male,Health and beauty,25,1,1.25,26.25,03/03/2019,-08:51:00,Ewallet,25,4.761904762,1.25,6,25,March,3,15,Normal,Sunday,1
+746-19-0921,Giza,Naypyitaw,Normal,Male,Food and beverages,21.58,1,1.079,22.659,09/02/2019,-13:58:00,Ewallet,21.58,4.761904762,1.079,7,21.58,September,9,10,Normal,Monday,0
+756-49-0168,Alex,Yangon,Member,Male,Fashion accessories,19.7,1,0.985,20.685,08/02/2019,-12:21:00,Ewallet,19.7,4.761904762,0.985,10,19.7,August,8,11,Normal,Friday,0
+236-86-3015,Giza,Naypyitaw,Member,Male,Home and lifestyle,13.98,1,0.699,14.679,04/02/2019,-10:22:00,Ewallet,13.98,4.761904762,0.699,10,13.98,April,4,13,Normal,Tuesday,0
+192-98-7397,Giza,Naypyitaw,Normal,Male,Fashion accessories,12.78,1,0.639,13.419,08/01/2019,-09:49:00,Ewallet,12.78,4.761904762,0.639,10,12.78,August,8,14,Normal,Thursday,0
+704-11-6354,Alex,Yangon,Member,Male,Home and lifestyle,58.9,8,23.56,494.76,06/01/2019,-12:37:00,Cash,471.2,4.761904762,23.56,9,471.2,June,6,11,Normal,Saturday,1
+114-35-5271,Cairo,Mandalay,Normal,Female,Electronic accessories,57.91,8,23.164,486.444,07/02/2019,-08:54:00,Cash,463.28,4.761904762,23.164,8,463.28,July,7,15,Normal,Tuesday,0
+841-35-6630,Giza,Naypyitaw,Member,Female,Electronic accessories,75.91,6,22.773,478.233,09/03/2019,-05:39:00,Cash,455.46,4.761904762,22.773,9,455.46,September,9,18,Normal,Tuesday,0
+577-34-7579,Giza,Naypyitaw,Member,Male,Food and beverages,50.49,9,22.7205,477.1305,10/01/2019,-06:44:00,Cash,454.41,4.761904762,22.7205,5,454.41,October,10,17,Normal,Tuesday,0
+130-98-8941,Giza,Naypyitaw,Normal,Male,Fashion accessories,64.26,7,22.491,472.311,09/02/2019,-14:00:00,Cash,449.82,4.761904762,22.491,6,449.82,September,9,10,Normal,Monday,0
+891-01-7034,Cairo,Mandalay,Normal,Female,Electronic accessories,74.71,6,22.413,470.673,01/01/2019,-04:53:00,Cash,448.26,4.761904762,22.413,7,448.26,January,1,19,Normal,Tuesday,0
+759-29-9521,Alex,Yangon,Member,Female,Fashion accessories,48.96,9,22.032,462.672,04/03/2019,-12:33:00,Cash,440.64,4.761904762,22.032,8,440.64,April,4,11,Normal,Wednesday,0
+354-25-5821,Cairo,Mandalay,Member,Female,Sports and travel,69.12,6,20.736,435.456,08/02/2019,-10:57:00,Cash,414.72,4.761904762,20.736,6,414.72,August,8,13,Normal,Friday,0
+420-18-8989,Alex,Yangon,Member,Female,Sports and travel,51.52,8,20.608,432.768,02/02/2019,-08:13:00,Cash,412.16,4.761904762,20.608,10,412.16,February,2,15,Normal,Saturday,1
+200-40-6154,Cairo,Mandalay,Member,Male,Home and lifestyle,65.91,6,19.773,415.233,09/02/2019,-12:15:00,Cash,395.46,4.761904762,19.773,6,395.46,September,9,11,Normal,Monday,0
+566-71-1091,Alex,Yangon,Normal,Male,Fashion accessories,77.02,5,19.255,404.355,03/02/2019,-08:01:00,Cash,385.1,4.761904762,19.255,6,385.1,March,3,15,Normal,Saturday,1
+530-90-9855,Alex,Yangon,Member,Male,Home and lifestyle,47.59,8,19.036,399.756,01/01/2019,-09:13:00,Cash,380.72,4.761904762,19.036,6,380.72,January,1,14,Normal,Tuesday,0
+749-81-8133,Alex,Yangon,Normal,Female,Fashion accessories,94.67,4,18.934,397.614,11/03/2019,-11:56:00,Cash,378.68,4.761904762,18.934,7,378.68,November,11,12,Normal,Sunday,1
+719-76-3868,Giza,Naypyitaw,Member,Male,Food and beverages,94.26,4,18.852,395.892,12/03/2019,-07:30:00,Cash,377.04,4.761904762,18.852,9,377.04,December,12,16,Normal,Tuesday,0
+132-32-9879,Cairo,Mandalay,Member,Female,Electronic accessories,93.96,4,18.792,394.632,09/03/2019,-06:00:00,Cash,375.84,4.761904762,18.792,10,375.84,September,9,18,Normal,Tuesday,0
+603-07-0961,Giza,Naypyitaw,Member,Male,Electronic accessories,74.79,5,18.6975,392.6475,10/01/2019,-12:26:00,Cash,373.95,4.761904762,18.6975,5,373.95,October,10,11,Normal,Tuesday,0
+198-84-7132,Cairo,Mandalay,Member,Male,Fashion accessories,40.61,9,18.2745,383.7645,02/01/2019,-10:20:00,Cash,365.49,4.761904762,18.2745,7,365.49,February,2,13,Normal,Friday,0
+299-29-0180,Cairo,Mandalay,Member,Female,Home and lifestyle,52.18,7,18.263,383.523,09/03/2019,-13:06:00,Cash,365.26,4.761904762,18.263,9,365.26,September,9,10,Normal,Tuesday,0
+484-22-8230,Giza,Naypyitaw,Member,Female,Fashion accessories,51.89,7,18.1615,381.3915,08/01/2019,-03:52:00,Cash,363.23,4.761904762,18.1615,4,363.23,August,8,20,Normal,Thursday,0
+533-66-5566,Cairo,Mandalay,Normal,Female,Home and lifestyle,51.07,7,17.8745,375.3645,12/01/2019,-12:18:00,Cash,357.49,4.761904762,17.8745,7,357.49,December,12,11,Normal,Sunday,1
+468-99-7231,Giza,Naypyitaw,Normal,Female,Home and lifestyle,44.01,8,17.604,369.684,03/03/2019,-06:24:00,Cash,352.08,4.761904762,17.604,9,352.08,March,3,17,Normal,Sunday,1
+244-08-0162,Cairo,Mandalay,Normal,Female,Health and beauty,34.21,10,17.105,359.205,02/01/2019,-11:00:00,Cash,342.1,4.761904762,17.105,5,342.1,February,2,13,Normal,Friday,0
+566-19-5475,Cairo,Mandalay,Normal,Male,Fashion accessories,47.97,7,16.7895,352.5795,07/01/2019,-03:08:00,Cash,335.79,4.761904762,16.7895,6,335.79,July,7,20,Normal,Monday,0
+834-25-9262,Giza,Naypyitaw,Normal,Female,Fashion accessories,81.68,4,16.336,343.056,06/01/2019,-11:48:00,Cash,326.72,4.761904762,16.336,9,326.72,June,6,12,Normal,Saturday,1
+443-82-0585,Alex,Yangon,Member,Female,Health and beauty,77.68,4,15.536,326.256,01/02/2019,-04:06:00,Cash,310.72,4.761904762,15.536,8,310.72,January,1,19,Normal,Wednesday,0
+563-91-7120,Alex,Yangon,Normal,Female,Fashion accessories,61.77,5,15.4425,324.2925,08/03/2019,-10:39:00,Cash,308.85,4.761904762,15.4425,7,308.85,August,8,13,Normal,Saturday,1
+221-25-5073,Alex,Yangon,Normal,Female,Food and beverages,74.66,4,14.932,313.572,04/03/2019,-13:21:00,Cash,298.64,4.761904762,14.932,8,298.64,April,4,10,Normal,Wednesday,0
+846-10-0341,Alex,Yangon,Normal,Female,Fashion accessories,42.57,7,14.8995,312.8895,06/01/2019,-12:09:00,Cash,297.99,4.761904762,14.8995,7,297.99,June,6,11,Normal,Saturday,1
+326-71-2155,Giza,Naypyitaw,Normal,Female,Sports and travel,73.95,4,14.79,310.59,03/02/2019,-13:58:00,Cash,295.8,4.761904762,14.79,6,295.8,March,3,10,Normal,Saturday,1
+409-49-6995,Giza,Naypyitaw,Member,Female,Food and beverages,47.27,6,14.181,297.801,05/02/2019,-13:43:00,Cash,283.62,4.761904762,14.181,9,283.62,May,5,10,Normal,Thursday,0
+689-16-9784,Giza,Naypyitaw,Normal,Male,Food and beverages,46.77,6,14.031,294.651,11/03/2019,-10:23:00,Cash,280.62,4.761904762,14.031,6,280.62,November,11,13,Normal,Sunday,1
+430-02-3888,Cairo,Mandalay,Normal,Male,Electronic accessories,46.02,6,13.806,289.926,07/02/2019,-08:05:00,Cash,276.12,4.761904762,13.806,7,276.12,July,7,15,Normal,Tuesday,0
+725-32-9708,Cairo,Mandalay,Member,Female,Fashion accessories,68.71,4,13.742,288.582,04/01/2019,-04:59:00,Cash,274.84,4.761904762,13.742,4,274.84,April,4,19,Normal,Monday,0
+211-05-0490,Giza,Naypyitaw,Member,Female,Electronic accessories,51.92,5,12.98,272.58,03/03/2019,-10:18:00,Cash,259.6,4.761904762,12.98,8,259.6,March,3,13,Normal,Sunday,1
+592-46-1692,Giza,Naypyitaw,Member,Female,Food and beverages,36.77,7,12.8695,270.2595,11/01/2019,-03:50:00,Cash,257.39,4.761904762,12.8695,7,257.39,November,11,20,Normal,Friday,0
+217-58-1179,Alex,Yangon,Member,Male,Home and lifestyle,62.65,4,12.53,263.13,05/01/2019,-12:35:00,Cash,250.6,4.761904762,12.53,4,250.6,May,5,11,Normal,Wednesday,0
+360-39-5055,Giza,Naypyitaw,Member,Female,Sports and travel,48.91,5,12.2275,256.7775,09/03/2019,-13:43:00,Cash,244.55,4.761904762,12.2275,7,244.55,September,9,10,Normal,Tuesday,0
+866-05-7563,Cairo,Mandalay,Member,Female,Electronic accessories,81.4,3,12.21,256.41,09/02/2019,-04:17:00,Cash,244.2,4.761904762,12.21,5,244.2,September,9,19,Normal,Monday,0
+565-67-6697,Cairo,Mandalay,Member,Male,Home and lifestyle,27,9,12.15,255.15,02/03/2019,-09:44:00,Cash,243,4.761904762,12.15,5,243,February,2,14,Normal,Sunday,1
+777-82-7220,Cairo,Mandalay,Member,Female,Home and lifestyle,30.12,8,12.048,253.008,03/03/2019,-10:59:00,Cash,240.96,4.761904762,12.048,8,240.96,March,3,13,Normal,Sunday,1
+531-56-4728,Alex,Yangon,Normal,Male,Home and lifestyle,80.08,3,12.012,252.252,11/02/2019,-08:31:00,Cash,240.24,4.761904762,12.012,5,240.24,November,11,15,Normal,Saturday,1
+124-31-1458,Alex,Yangon,Member,Female,Electronic accessories,79.59,3,11.9385,250.7085,08/01/2019,-09:30:00,Cash,238.77,4.761904762,11.9385,7,238.77,August,8,14,Normal,Thursday,0
+149-14-0304,Giza,Naypyitaw,Member,Female,Health and beauty,28.5,8,11.4,239.4,06/02/2019,-09:36:00,Cash,228,4.761904762,11.4,7,228,June,6,14,Normal,Sunday,1
+162-48-8011,Alex,Yangon,Member,Female,Food and beverages,44.59,5,11.1475,234.0975,10/02/2019,-08:50:00,Cash,222.95,4.761904762,11.1475,8,222.95,October,10,15,Normal,Wednesday,0
+447-15-7839,Alex,Yangon,Member,Female,Sports and travel,22.24,10,11.12,233.52,09/02/2019,-13:00:00,Cash,222.4,4.761904762,11.12,4,222.4,September,9,11,Normal,Monday,0
+526-86-8552,Giza,Naypyitaw,Member,Female,Home and lifestyle,21.82,10,10.91,229.11,07/01/2019,-06:24:00,Cash,218.2,4.761904762,10.91,7,218.2,July,7,17,Normal,Monday,0
+717-96-4189,Giza,Naypyitaw,Normal,Female,Electronic accessories,35.49,6,10.647,223.587,02/02/2019,-11:20:00,Cash,212.94,4.761904762,10.647,4,212.94,February,2,12,Normal,Saturday,1
+551-21-3069,Giza,Naypyitaw,Member,Female,Electronic accessories,23.07,9,10.3815,218.0115,01/02/2019,-12:33:00,Cash,207.63,4.761904762,10.3815,5,207.63,January,1,11,Normal,Wednesday,0
+891-58-8335,Cairo,Mandalay,Member,Female,Sports and travel,29.61,7,10.3635,217.6335,11/03/2019,-08:07:00,Cash,207.27,4.761904762,10.3635,6,207.27,November,11,15,Normal,Sunday,1
+276-75-6884,Alex,Yangon,Normal,Female,Health and beauty,68.71,3,10.3065,216.4365,04/03/2019,-13:55:00,Cash,206.13,4.761904762,10.3065,9,206.13,April,4,10,Normal,Wednesday,0
+639-76-1242,Giza,Naypyitaw,Normal,Male,Food and beverages,40.52,5,10.13,212.73,03/02/2019,-08:41:00,Cash,202.6,4.761904762,10.13,4,202.6,March,3,15,Normal,Saturday,1
+257-60-7754,Alex,Yangon,Normal,Female,Electronic accessories,50.23,4,10.046,210.966,08/01/2019,-06:48:00,Cash,200.92,4.761904762,10.046,9,200.92,August,8,17,Normal,Thursday,0
+868-81-1752,Cairo,Mandalay,Normal,Male,Home and lifestyle,22.02,9,9.909,208.089,07/02/2019,-05:12:00,Cash,198.18,4.761904762,9.909,7,198.18,July,7,18,Normal,Tuesday,0
+565-17-3836,Alex,Yangon,Member,Female,Health and beauty,47.67,4,9.534,200.214,12/03/2019,-09:39:00,Cash,190.68,4.761904762,9.534,9,190.68,December,12,14,Normal,Tuesday,0
+732-04-5373,Cairo,Mandalay,Member,Male,Home and lifestyle,46.47,4,9.294,195.174,08/02/2019,-13:07:00,Cash,185.88,4.761904762,9.294,7,185.88,August,8,10,Normal,Friday,0
+201-86-2184,Cairo,Mandalay,Member,Female,Electronic accessories,26.26,7,9.191,193.011,02/02/2019,-04:20:00,Cash,183.82,4.761904762,9.191,10,183.82,February,2,19,Normal,Saturday,1
+120-06-4233,Giza,Naypyitaw,Member,Female,Electronic accessories,30.61,6,9.183,192.843,12/03/2019,-03:24:00,Cash,183.66,4.761904762,9.183,9,183.66,December,12,20,Normal,Tuesday,0
+418-05-0656,Cairo,Mandalay,Normal,Female,Fashion accessories,25.56,7,8.946,187.866,02/02/2019,-03:18:00,Cash,178.92,4.761904762,8.946,7,178.92,February,2,20,Normal,Saturday,1
+745-71-3520,Alex,Yangon,Member,Female,Electronic accessories,25.22,7,8.827,185.367,04/02/2019,-13:37:00,Cash,176.54,4.761904762,8.827,8,176.54,April,4,10,Normal,Tuesday,0
+346-12-3257,Cairo,Mandalay,Member,Male,Electronic accessories,19.24,9,8.658,181.818,04/03/2019,-07:32:00,Cash,173.16,4.761904762,8.658,8,173.16,April,4,16,Normal,Wednesday,0
+744-82-9138,Giza,Naypyitaw,Normal,Male,Fashion accessories,86.13,2,8.613,180.873,07/02/2019,-06:01:00,Cash,172.26,4.761904762,8.613,8,172.26,July,7,17,Normal,Tuesday,0
+770-42-8960,Cairo,Mandalay,Normal,Male,Food and beverages,21.12,8,8.448,177.408,01/01/2019,-04:29:00,Cash,168.96,4.761904762,8.448,6,168.96,January,1,19,Normal,Tuesday,0
+733-33-4967,Giza,Naypyitaw,Normal,Male,Electronic accessories,20.85,8,8.34,175.14,03/03/2019,-04:43:00,Cash,166.8,4.761904762,8.34,6,166.8,March,3,19,Normal,Sunday,1
+848-42-2560,Alex,Yangon,Normal,Female,Fashion accessories,81.91,2,8.191,172.011,05/03/2019,-06:17:00,Cash,163.82,4.761904762,8.191,8,163.82,May,5,17,Normal,Friday,0
+867-47-1948,Giza,Naypyitaw,Normal,Female,Home and lifestyle,15.8,10,7.9,165.9,09/01/2019,-11:53:00,Cash,158,4.761904762,7.9,8,158,September,9,12,Normal,Sunday,1
+387-49-4215,Cairo,Mandalay,Member,Female,Sports and travel,48.5,3,7.275,152.775,08/01/2019,-11:10:00,Cash,145.5,4.761904762,7.275,7,145.5,August,8,12,Normal,Thursday,0
+198-66-9832,Cairo,Mandalay,Member,Female,Fashion accessories,72.04,2,7.204,151.284,04/02/2019,-04:22:00,Cash,144.08,4.761904762,7.204,10,144.08,April,4,19,Normal,Tuesday,0
+715-20-1673,Cairo,Mandalay,Normal,Male,Electronic accessories,28.38,5,7.095,148.995,06/03/2019,-03:03:00,Cash,141.9,4.761904762,7.095,9,141.9,June,6,20,Normal,Monday,0
+423-64-4619,Alex,Yangon,Member,Female,Health and beauty,15.55,9,6.9975,146.9475,07/03/2019,-10:48:00,Cash,139.95,4.761904762,6.9975,5,139.95,July,7,13,Normal,Wednesday,0
+695-51-0018,Cairo,Mandalay,Normal,Female,Sports and travel,34.84,4,6.968,146.328,10/02/2019,-05:24:00,Cash,139.36,4.761904762,6.968,7,139.36,October,10,18,Normal,Wednesday,0
+744-09-5786,Cairo,Mandalay,Normal,Male,Electronic accessories,22.01,6,6.603,138.663,02/01/2019,-05:10:00,Cash,132.06,4.761904762,6.603,8,132.06,February,2,18,Normal,Friday,0
+322-02-2271,Cairo,Mandalay,Normal,Female,Sports and travel,42.97,3,6.4455,135.3555,03/02/2019,-12:14:00,Cash,128.91,4.761904762,6.4455,9,128.91,March,3,11,Normal,Saturday,1
+830-58-2383,Cairo,Mandalay,Normal,Male,Home and lifestyle,31.75,4,6.35,133.35,08/02/2019,-08:34:00,Cash,127,4.761904762,6.35,9,127,August,8,15,Normal,Friday,0
+556-97-7101,Giza,Naypyitaw,Normal,Female,Electronic accessories,63.22,2,6.322,132.762,01/01/2019,-08:09:00,Cash,126.44,4.761904762,6.322,8,126.44,January,1,15,Normal,Tuesday,0
+133-14-7229,Giza,Naypyitaw,Normal,Male,Health and beauty,62.87,2,6.287,132.027,01/01/2019,-12:17:00,Cash,125.74,4.761904762,6.287,5,125.74,January,1,11,Normal,Tuesday,0
+748-45-2862,Alex,Yangon,Member,Female,Home and lifestyle,28.31,4,5.662,118.902,07/03/2019,-05:25:00,Cash,113.24,4.761904762,5.662,8,113.24,July,7,18,Normal,Wednesday,0
+554-53-8700,Giza,Naypyitaw,Member,Female,Home and lifestyle,56.11,2,5.611,117.831,02/02/2019,-13:49:00,Cash,112.22,4.761904762,5.611,6,112.22,February,2,10,Normal,Saturday,1
+132-23-6451,Alex,Yangon,Member,Male,Health and beauty,20.97,5,5.2425,110.0925,04/01/2019,-10:39:00,Cash,104.85,4.761904762,5.2425,8,104.85,April,4,13,Normal,Monday,0
+529-56-3974,Cairo,Mandalay,Member,Female,Electronic accessories,25.51,4,5.102,107.142,09/03/2019,-06:57:00,Cash,102.04,4.761904762,5.102,7,102.04,September,9,17,Normal,Tuesday,0
+181-82-6255,Cairo,Mandalay,Normal,Female,Home and lifestyle,16.37,6,4.911,103.131,08/02/2019,-13:02:00,Cash,98.22,4.761904762,4.911,7,98.22,August,8,10,Normal,Friday,0
+343-75-9322,Cairo,Mandalay,Member,Female,Sports and travel,11.85,8,4.74,99.54,09/01/2019,-07:26:00,Cash,94.8,4.761904762,4.74,4,94.8,September,9,16,Normal,Sunday,1
+875-31-8302,Cairo,Mandalay,Normal,Male,Sports and travel,93.38,1,4.669,98.049,03/01/2019,-10:53:00,Cash,93.38,4.761904762,4.669,10,93.38,March,3,13,Normal,Friday,0
+364-33-8584,Cairo,Mandalay,Member,Female,Food and beverages,17.63,5,4.4075,92.5575,08/03/2019,-08:33:00,Cash,88.15,4.761904762,4.4075,8,88.15,August,8,15,Normal,Saturday,1
+390-31-6381,Giza,Naypyitaw,Normal,Male,Food and beverages,27.22,3,4.083,85.743,07/01/2019,-11:23:00,Cash,81.66,4.761904762,4.083,7,81.66,July,7,12,Normal,Monday,0
+226-31-3081,Giza,Naypyitaw,Normal,Female,Electronic accessories,15.28,5,3.82,80.22,08/03/2019,-13:31:00,Cash,76.4,4.761904762,3.82,10,76.4,August,8,10,Normal,Saturday,1
+871-39-9221,Giza,Naypyitaw,Member,Female,Electronic accessories,12.45,6,3.735,78.435,09/02/2019,-10:49:00,Cash,74.7,4.761904762,3.735,4,74.7,September,9,13,Normal,Monday,0
+227-50-3718,Alex,Yangon,Normal,Male,Health and beauty,14.62,5,3.655,76.755,04/03/2019,-11:37:00,Cash,73.1,4.761904762,3.655,4,73.1,April,4,12,Normal,Wednesday,0
+279-74-2924,Cairo,Mandalay,Member,Male,Electronic accessories,72.17,1,3.6085,75.7785,04/01/2019,-04:20:00,Cash,72.17,4.761904762,3.6085,6,72.17,April,4,19,Normal,Monday,0
+441-94-7118,Alex,Yangon,Member,Male,Electronic accessories,71.95,1,3.5975,75.5475,04/02/2019,-11:46:00,Cash,71.95,4.761904762,3.5975,7,71.95,April,4,12,Normal,Tuesday,0
+346-84-3103,Cairo,Mandalay,Member,Female,Electronic accessories,13.22,5,3.305,69.405,02/03/2019,-04:34:00,Cash,66.1,4.761904762,3.305,4,66.1,February,2,19,Normal,Sunday,1
+428-83-5800,Giza,Naypyitaw,Member,Female,Food and beverages,21.08,3,3.162,66.402,09/02/2019,-13:35:00,Cash,63.24,4.761904762,3.162,7,63.24,September,9,10,Normal,Monday,0
+885-56-0389,Giza,Naypyitaw,Member,Male,Fashion accessories,52.35,1,2.6175,54.9675,12/02/2019,-06:11:00,Cash,52.35,4.761904762,2.6175,4,52.35,December,12,17,Normal,Monday,0
+560-49-6611,Alex,Yangon,Member,Female,Sports and travel,45.58,1,2.279,47.859,07/02/2019,-09:47:00,Cash,45.58,4.761904762,2.279,10,45.58,July,7,14,Normal,Tuesday,0
+504-35-8843,Alex,Yangon,Member,Female,Sports and travel,42.47,1,2.1235,44.5935,02/01/2019,-07:03:00,Cash,42.47,4.761904762,2.1235,6,42.47,February,2,16,Normal,Friday,0
+687-15-1097,Giza,Naypyitaw,Member,Female,Health and beauty,21.12,2,2.112,44.352,03/01/2019,-04:43:00,Cash,42.24,4.761904762,2.112,10,42.24,March,3,19,Normal,Friday,0
+324-92-3863,Alex,Yangon,Member,Male,Electronic accessories,20.89,2,2.089,43.869,05/02/2019,-05:15:00,Cash,41.78,4.761904762,2.089,10,41.78,May,5,18,Normal,Thursday,0
+528-87-5606,Cairo,Mandalay,Member,Female,Electronic accessories,39.48,1,1.974,41.454,12/02/2019,-04:17:00,Cash,39.48,4.761904762,1.974,6,39.48,December,12,19,Normal,Monday,0
+390-17-5806,Giza,Naypyitaw,Member,Female,Food and beverages,38.42,1,1.921,40.341,02/02/2019,-07:27:00,Cash,38.42,4.761904762,1.921,9,38.42,February,2,16,Normal,Saturday,1
+649-29-6775,Cairo,Mandalay,Member,Female,Fashion accessories,33.52,1,1.676,35.196,08/02/2019,-08:29:00,Cash,33.52,4.761904762,1.676,7,33.52,August,8,15,Normal,Friday,0
+727-02-1313,Alex,Yangon,Member,Male,Food and beverages,31.84,1,1.592,33.432,09/02/2019,-10:38:00,Cash,31.84,4.761904762,1.592,8,31.84,September,9,13,Normal,Monday,0
+320-49-6392,Giza,Naypyitaw,Normal,Female,Electronic accessories,30.24,1,1.512,31.752,04/03/2019,-08:16:00,Cash,30.24,4.761904762,1.512,8,30.24,April,4,15,Normal,Wednesday,0
+382-03-4532,Alex,Yangon,Member,Female,Health and beauty,18.33,1,0.9165,19.2465,02/02/2019,-05:10:00,Cash,18.33,4.761904762,0.9165,4,18.33,February,2,18,Normal,Saturday,1
+489-64-4354,Giza,Naypyitaw,Normal,Male,Fashion accessories,16.28,1,0.814,17.094,09/03/2019,-08:24:00,Cash,16.28,4.761904762,0.814,5,16.28,September,9,15,Normal,Tuesday,0
+490-29-1201,Alex,Yangon,Normal,Female,Sports and travel,15.34,1,0.767,16.107,06/01/2019,-12:51:00,Cash,15.34,4.761904762,0.767,6,15.34,June,6,11,Normal,Saturday,1
+784-21-9238,Giza,Naypyitaw,Member,Male,Sports and travel,10.17,1,0.5085,10.6785,07/02/2019,-09:45:00,Cash,10.17,4.761904762,0.5085,6,10.17,July,7,14,Normal,Tuesday,0
+607-76-6216,Giza,Naypyitaw,Member,Female,Fashion accessories,92.49,5,23.1225,485.5725,02/03/2019,-07:25:00,Credit card,462.45,4.761904762,23.1225,9,462.45,February,2,16,Normal,Sunday,1
+102-77-2261,Giza,Naypyitaw,Member,Male,Health and beauty,65.31,7,22.8585,480.0285,05/03/2019,-05:58:00,Credit card,457.17,4.761904762,22.8585,4,457.17,May,5,18,Normal,Friday,0
+811-03-8790,Alex,Yangon,Normal,Female,Electronic accessories,45.48,10,22.74,477.54,01/03/2019,-13:38:00,Credit card,454.8,4.761904762,22.74,5,454.8,January,1,10,Normal,Thursday,0
+263-10-3913,Giza,Naypyitaw,Member,Female,Fashion accessories,49.04,9,22.068,463.428,09/01/2019,-09:40:00,Credit card,441.36,4.761904762,22.068,9,441.36,September,9,14,Normal,Sunday,1
+765-26-6951,Alex,Yangon,Member,Female,Sports and travel,72.61,6,21.783,457.443,01/01/2019,-13:21:00,Credit card,435.66,4.761904762,21.783,7,435.66,January,1,10,Normal,Tuesday,0
+405-31-3305,Alex,Yangon,Member,Male,Fashion accessories,43.13,10,21.565,452.865,02/02/2019,-05:29:00,Credit card,431.3,4.761904762,21.565,6,431.3,February,2,18,Normal,Saturday,1
+659-36-1684,Giza,Naypyitaw,Member,Female,Sports and travel,57.12,7,19.992,419.832,12/01/2019,-11:58:00,Credit card,399.84,4.761904762,19.992,6,399.84,December,12,12,Normal,Sunday,1
+374-17-3652,Cairo,Mandalay,Member,Female,Food and beverages,42.82,9,19.269,404.649,05/02/2019,-08:34:00,Credit card,385.38,4.761904762,19.269,9,385.38,May,5,15,Normal,Thursday,0
+632-90-0281,Giza,Naypyitaw,Normal,Female,Fashion accessories,37.55,10,18.775,394.275,08/03/2019,-03:59:00,Credit card,375.5,4.761904762,18.775,9,375.5,August,8,20,Normal,Saturday,1
+493-65-6248,Giza,Naypyitaw,Member,Female,Sports and travel,36.98,10,18.49,388.29,01/01/2019,-04:12:00,Credit card,369.8,4.761904762,18.49,7,369.8,January,1,19,Normal,Tuesday,0
+889-04-9723,Cairo,Mandalay,Member,Female,Food and beverages,89.14,4,17.828,374.388,07/01/2019,-11:40:00,Credit card,356.56,4.761904762,17.828,8,356.56,July,7,12,Normal,Monday,0
+422-29-8786,Alex,Yangon,Normal,Female,Home and lifestyle,67.09,5,16.7725,352.2225,03/01/2019,-07:13:00,Credit card,335.45,4.761904762,16.7725,9,335.45,March,3,16,Normal,Friday,0
+289-15-7034,Alex,Yangon,Member,Male,Sports and travel,82.33,4,16.466,345.786,11/01/2019,-13:23:00,Credit card,329.32,4.761904762,16.466,8,329.32,November,11,10,Normal,Friday,0
+810-60-6344,Giza,Naypyitaw,Normal,Female,Electronic accessories,40.86,8,16.344,343.224,07/02/2019,-09:22:00,Credit card,326.88,4.761904762,16.344,6,326.88,July,7,14,Normal,Tuesday,0
+815-04-6282,Giza,Naypyitaw,Member,Female,Sports and travel,64.97,5,16.2425,341.0925,08/02/2019,-11:08:00,Credit card,324.85,4.761904762,16.2425,6,324.85,August,8,12,Normal,Friday,0
+631-41-3108,Alex,Yangon,Normal,Female,Home and lifestyle,46.33,7,16.2155,340.5255,03/03/2019,-10:37:00,Credit card,324.31,4.761904762,16.2155,7,324.31,March,3,13,Normal,Sunday,1
+246-55-6923,Giza,Naypyitaw,Member,Female,Home and lifestyle,35.79,9,16.1055,338.2155,10/03/2019,-08:54:00,Credit card,322.11,4.761904762,16.1055,5,322.11,October,10,15,Normal,Thursday,0
+843-01-4703,Cairo,Mandalay,Member,Female,Home and lifestyle,35.38,9,15.921,334.341,05/01/2019,-04:10:00,Credit card,318.42,4.761904762,15.921,10,318.42,May,5,19,Normal,Wednesday,0
+799-71-1548,Alex,Yangon,Member,Male,Electronic accessories,77.72,4,15.544,326.424,07/01/2019,-07:49:00,Credit card,310.88,4.761904762,15.544,9,310.88,July,7,16,Normal,Monday,0
+811-35-1094,Cairo,Mandalay,Member,Male,Electronic accessories,50.45,6,15.135,317.835,06/02/2019,-08:44:00,Credit card,302.7,4.761904762,15.135,9,302.7,June,6,15,Normal,Sunday,1
+210-67-5886,Giza,Naypyitaw,Member,Female,Health and beauty,98.21,3,14.7315,309.3615,05/02/2019,-13:19:00,Credit card,294.63,4.761904762,14.7315,8,294.63,May,5,10,Normal,Thursday,0
+189-08-9157,Giza,Naypyitaw,Member,Female,Fashion accessories,31.73,9,14.2785,299.8485,08/01/2019,-07:43:00,Credit card,285.57,4.761904762,14.2785,6,285.57,August,8,16,Normal,Thursday,0
+144-51-6085,Alex,Yangon,Member,Male,Home and lifestyle,70.74,4,14.148,297.108,05/01/2019,-07:55:00,Credit card,282.96,4.761904762,14.148,4,282.96,May,5,16,Normal,Wednesday,0
+302-15-2162,Giza,Naypyitaw,Member,Male,Health and beauty,46.53,6,13.959,293.139,03/03/2019,-13:06:00,Credit card,279.18,4.761904762,13.959,4,279.18,March,3,10,Normal,Sunday,1
+458-41-1477,Giza,Naypyitaw,Normal,Female,Health and beauty,46.26,6,13.878,291.438,08/03/2019,-06:49:00,Credit card,277.56,4.761904762,13.878,10,277.56,August,8,17,Normal,Saturday,1
+670-71-7306,Cairo,Mandalay,Normal,Male,Sports and travel,44.63,6,13.389,281.169,02/01/2019,-03:52:00,Credit card,267.78,4.761904762,13.389,5,267.78,February,2,20,Normal,Friday,0
+380-94-4661,Giza,Naypyitaw,Member,Male,Electronic accessories,65.94,4,13.188,276.948,07/02/2019,-10:55:00,Credit card,263.76,4.761904762,13.188,7,263.76,July,7,13,Normal,Tuesday,0
+440-59-5691,Giza,Naypyitaw,Member,Female,Health and beauty,37.15,7,13.0025,273.0525,08/02/2019,-10:48:00,Credit card,260.05,4.761904762,13.0025,8,260.05,August,8,13,Normal,Friday,0
+345-68-9016,Giza,Naypyitaw,Member,Female,Sports and travel,31.67,8,12.668,266.028,02/01/2019,-07:41:00,Credit card,253.36,4.761904762,12.668,6,253.36,February,2,16,Normal,Friday,0
+793-10-3222,Cairo,Mandalay,Member,Female,Health and beauty,41.06,6,12.318,258.678,05/03/2019,-10:30:00,Credit card,246.36,4.761904762,12.318,8,246.36,May,5,13,Normal,Friday,0
+584-86-7256,Giza,Naypyitaw,Member,Male,Sports and travel,34.56,7,12.096,254.016,11/03/2019,-07:53:00,Credit card,241.92,4.761904762,12.096,7,241.92,November,11,16,Normal,Sunday,1
+190-59-3964,Cairo,Mandalay,Member,Male,Food and beverages,47.16,5,11.79,247.59,03/02/2019,-09:25:00,Credit card,235.8,4.761904762,11.79,6,235.8,March,3,14,Normal,Saturday,1
+284-34-9626,Cairo,Mandalay,Normal,Female,Home and lifestyle,77.04,3,11.556,242.676,11/02/2019,-13:21:00,Credit card,231.12,4.761904762,11.556,7,231.12,November,11,10,Normal,Saturday,1
+801-88-0346,Giza,Naypyitaw,Normal,Female,Fashion accessories,76.06,3,11.409,239.589,05/01/2019,-03:30:00,Credit card,228.18,4.761904762,11.409,10,228.18,May,5,20,Normal,Wednesday,0
+609-81-8548,Alex,Yangon,Member,Female,Home and lifestyle,37.44,6,11.232,235.872,06/02/2019,-10:05:00,Credit card,224.64,4.761904762,11.232,6,224.64,June,6,13,Normal,Sunday,1
+540-11-4336,Alex,Yangon,Normal,Male,Food and beverages,24.94,9,11.223,235.683,11/01/2019,-07:11:00,Credit card,224.46,4.761904762,11.223,6,224.46,November,11,16,Normal,Friday,0
+755-12-3214,Giza,Naypyitaw,Member,Female,Fashion accessories,44.22,5,11.055,232.155,05/03/2019,-06:53:00,Credit card,221.1,4.761904762,11.055,9,221.1,May,5,17,Normal,Friday,0
+704-20-4138,Giza,Naypyitaw,Member,Female,Health and beauty,29.67,7,10.3845,218.0745,11/03/2019,-05:02:00,Credit card,207.69,4.761904762,10.3845,8,207.69,November,11,18,Normal,Sunday,1
+127-47-6963,Alex,Yangon,Normal,Male,Health and beauty,51.71,4,10.342,217.182,09/03/2019,-10:07:00,Credit card,206.84,4.761904762,10.342,10,206.84,September,9,13,Normal,Tuesday,0
+345-08-4992,Alex,Yangon,Normal,Male,Home and lifestyle,33.99,6,10.197,214.137,08/03/2019,-08:23:00,Credit card,203.94,4.761904762,10.197,8,203.94,August,8,15,Normal,Saturday,1
+610-46-4100,Alex,Yangon,Normal,Male,Health and beauty,28.95,7,10.1325,212.7825,03/03/2019,-03:29:00,Credit card,202.65,4.761904762,10.1325,6,202.65,March,3,20,Normal,Sunday,1
+446-47-6729,Giza,Naypyitaw,Normal,Male,Fashion accessories,99.82,2,9.982,209.622,02/01/2019,-05:51:00,Credit card,199.64,4.761904762,9.982,7,199.64,February,2,18,Normal,Friday,0
+126-54-1082,Alex,Yangon,Member,Female,Home and lifestyle,21.54,9,9.693,203.553,07/01/2019,-12:16:00,Credit card,193.86,4.761904762,9.693,9,193.86,July,7,11,Normal,Monday,0
+254-31-0042,Alex,Yangon,Member,Male,Electronic accessories,21.5,9,9.675,203.175,06/03/2019,-11:14:00,Credit card,193.5,4.761904762,9.675,8,193.5,June,6,12,Normal,Monday,0
+651-61-0874,Giza,Naypyitaw,Normal,Male,Home and lifestyle,46.22,4,9.244,194.124,12/03/2019,-03:56:00,Credit card,184.88,4.761904762,9.244,6,184.88,December,12,20,Normal,Tuesday,0
+750-57-9686,Giza,Naypyitaw,Normal,Female,Home and lifestyle,45.38,4,9.076,190.596,08/01/2019,-10:12:00,Credit card,181.52,4.761904762,9.076,9,181.52,August,8,13,Normal,Thursday,0
+381-20-0914,Alex,Yangon,Member,Female,Fashion accessories,20.01,9,9.0045,189.0945,12/01/2019,-08:12:00,Credit card,180.09,4.761904762,9.0045,6,180.09,December,12,15,Normal,Sunday,1
+258-92-7466,Alex,Yangon,Normal,Female,Health and beauty,35.68,5,8.92,187.32,06/02/2019,-05:27:00,Credit card,178.4,4.761904762,8.92,7,178.4,June,6,18,Normal,Sunday,1
+175-54-2529,Alex,Yangon,Member,Male,Food and beverages,22.17,8,8.868,186.228,03/03/2019,-06:59:00,Credit card,177.36,4.761904762,8.868,10,177.36,March,3,17,Normal,Sunday,1
+189-17-4241,Alex,Yangon,Member,Female,Fashion accessories,87.67,2,8.767,184.107,10/03/2019,-11:43:00,Credit card,175.34,4.761904762,8.767,8,175.34,October,10,12,Normal,Thursday,0
+746-68-6593,Giza,Naypyitaw,Member,Female,Sports and travel,87.16,2,8.716,183.036,11/01/2019,-09:31:00,Credit card,174.32,4.761904762,8.716,10,174.32,November,11,14,Normal,Friday,0
+214-30-2776,Cairo,Mandalay,Member,Female,Electronic accessories,34.49,5,8.6225,181.0725,11/03/2019,-04:16:00,Credit card,172.45,4.761904762,8.6225,9,172.45,November,11,19,Normal,Sunday,1
+790-29-1172,Cairo,Mandalay,Normal,Female,Food and beverages,57.34,3,8.601,180.621,10/03/2019,-05:01:00,Credit card,172.02,4.761904762,8.601,8,172.02,October,10,18,Normal,Thursday,0
+442-44-6497,Giza,Naypyitaw,Member,Male,Home and lifestyle,55.57,3,8.3355,175.0455,08/01/2019,-12:18:00,Credit card,166.71,4.761904762,8.3355,6,166.71,August,8,11,Normal,Thursday,0
+756-93-1854,Giza,Naypyitaw,Member,Female,Fashion accessories,83.35,2,8.335,175.035,02/02/2019,-09:55:00,Credit card,166.7,4.761904762,8.335,10,166.7,February,2,14,Normal,Saturday,1
+699-01-4164,Giza,Naypyitaw,Normal,Male,Health and beauty,41.5,4,8.3,174.3,12/03/2019,-04:02:00,Credit card,166,4.761904762,8.3,8,166,December,12,19,Normal,Tuesday,0
+628-34-3388,Giza,Naypyitaw,Member,Female,Fashion accessories,27.38,6,8.214,172.494,05/01/2019,-03:06:00,Credit card,164.28,4.761904762,8.214,8,164.28,May,5,20,Normal,Wednesday,0
+199-75-8169,Alex,Yangon,Member,Female,Sports and travel,15.81,10,7.905,166.005,06/03/2019,-11:33:00,Credit card,158.1,4.761904762,7.905,9,158.1,June,6,12,Normal,Monday,0
+378-07-7001,Cairo,Mandalay,Member,Male,Electronic accessories,48.09,3,7.2135,151.4835,10/02/2019,-05:37:00,Credit card,144.27,4.761904762,7.2135,8,144.27,October,10,18,Normal,Wednesday,0
+656-16-1063,Cairo,Mandalay,Normal,Male,Sports and travel,46.42,3,6.963,146.223,04/01/2019,-10:36:00,Credit card,139.26,4.761904762,6.963,4,139.26,April,4,13,Normal,Monday,0
+453-12-7053,Giza,Naypyitaw,Normal,Male,Fashion accessories,45.74,3,6.861,144.081,10/03/2019,-06:22:00,Credit card,137.22,4.761904762,6.861,6,137.22,October,10,17,Normal,Thursday,0
+585-86-8361,Alex,Yangon,Normal,Female,Food and beverages,27.28,5,6.82,143.22,03/02/2019,-13:29:00,Credit card,136.4,4.761904762,6.82,9,136.4,March,3,10,Normal,Saturday,1
+399-69-4630,Giza,Naypyitaw,Normal,Male,Electronic accessories,22.21,6,6.663,139.923,07/03/2019,-13:37:00,Credit card,133.26,4.761904762,6.663,9,133.26,July,7,10,Normal,Wednesday,0
+767-97-4650,Cairo,Mandalay,Member,Female,Sports and travel,64.83,2,6.483,136.143,08/01/2019,-12:01:00,Credit card,129.66,4.761904762,6.483,8,129.66,August,8,11,Normal,Thursday,0
+596-42-3999,Cairo,Mandalay,Normal,Male,Food and beverages,18.22,7,6.377,133.917,10/03/2019,-09:56:00,Credit card,127.54,4.761904762,6.377,7,127.54,October,10,14,Normal,Thursday,0
+148-82-2527,Giza,Naypyitaw,Member,Female,Home and lifestyle,12.12,10,6.06,127.26,05/03/2019,-10:16:00,Credit card,121.2,4.761904762,6.06,8,121.2,May,5,13,Normal,Friday,0
+448-81-5016,Alex,Yangon,Normal,Male,Health and beauty,59.77,2,5.977,125.517,11/03/2019,-11:59:00,Credit card,119.54,4.761904762,5.977,6,119.54,November,11,12,Normal,Sunday,1
+669-54-1719,Cairo,Mandalay,Member,Female,Electronic accessories,18.93,6,5.679,119.259,10/02/2019,-11:15:00,Credit card,113.58,4.761904762,5.679,8,113.58,October,10,12,Normal,Wednesday,0
+883-69-1285,Cairo,Mandalay,Member,Male,Fashion accessories,49.92,2,4.992,104.832,06/03/2019,-12:05:00,Credit card,99.84,4.761904762,4.992,7,99.84,June,6,11,Normal,Monday,0
+241-96-5076,Cairo,Mandalay,Member,Female,Home and lifestyle,49.1,2,4.91,103.11,08/01/2019,-11:02:00,Credit card,98.2,4.761904762,4.91,6,98.2,August,8,12,Normal,Thursday,0
+602-80-9671,Giza,Naypyitaw,Member,Female,Home and lifestyle,15.95,6,4.785,100.485,09/02/2019,-06:45:00,Credit card,95.7,4.761904762,4.785,5,95.7,September,9,17,Normal,Monday,0
+512-91-0811,Giza,Naypyitaw,Member,Female,Health and beauty,89.75,1,4.4875,94.2375,06/02/2019,-03:55:00,Credit card,89.75,4.761904762,4.4875,7,89.75,June,6,20,Normal,Sunday,1
+247-11-2470,Alex,Yangon,Member,Female,Fashion accessories,22.32,4,4.464,93.744,01/03/2019,-07:37:00,Credit card,89.28,4.761904762,4.464,4,89.28,January,1,16,Normal,Thursday,0
+586-25-0848,Alex,Yangon,Normal,Female,Sports and travel,12.34,7,4.319,90.699,04/03/2019,-12:41:00,Credit card,86.38,4.761904762,4.319,7,86.38,April,4,11,Normal,Wednesday,0
+225-98-1496,Giza,Naypyitaw,Member,Female,Fashion accessories,27.02,3,4.053,85.113,02/03/2019,-10:59:00,Credit card,81.06,4.761904762,4.053,7,81.06,February,2,13,Normal,Sunday,1
+860-73-6466,Alex,Yangon,Member,Female,Sports and travel,39.47,2,3.947,82.887,02/03/2019,-07:44:00,Credit card,78.94,4.761904762,3.947,5,78.94,February,2,16,Normal,Sunday,1
+172-42-8274,Cairo,Mandalay,Normal,Female,Electronic accessories,38.27,2,3.827,80.367,02/03/2019,-05:42:00,Credit card,76.54,4.761904762,3.827,6,76.54,February,2,18,Normal,Sunday,1
+343-87-0864,Giza,Naypyitaw,Member,Male,Health and beauty,75.88,1,3.794,79.674,03/01/2019,-13:30:00,Credit card,75.88,4.761904762,3.794,7,75.88,March,3,10,Normal,Friday,0
+277-63-2961,Cairo,Mandalay,Member,Male,Sports and travel,73.97,1,3.6985,77.6685,03/02/2019,-08:07:00,Credit card,73.97,4.761904762,3.6985,5,73.97,March,3,15,Normal,Saturday,1
+339-12-4827,Cairo,Mandalay,Member,Female,Fashion accessories,73.96,1,3.698,77.658,05/01/2019,-12:28:00,Credit card,73.96,4.761904762,3.698,5,73.96,May,5,11,Normal,Wednesday,0
+631-34-1880,Giza,Naypyitaw,Member,Male,Food and beverages,24.31,3,3.6465,76.5765,08/01/2019,-04:51:00,Credit card,72.93,4.761904762,3.6465,4,72.93,August,8,19,Normal,Thursday,0
+665-32-9167,Alex,Yangon,Member,Female,Health and beauty,36.26,2,3.626,76.146,10/01/2019,-06:45:00,Credit card,72.52,4.761904762,3.626,7,72.52,October,10,17,Normal,Tuesday,0
+841-18-8232,Cairo,Mandalay,Normal,Female,Food and beverages,71.2,1,3.56,74.76,05/01/2019,-03:20:00,Credit card,71.2,4.761904762,3.56,9,71.2,May,5,20,Normal,Wednesday,0
+870-76-1733,Alex,Yangon,Member,Female,Food and beverages,14.23,5,3.5575,74.7075,01/02/2019,-13:52:00,Credit card,71.15,4.761904762,3.5575,4,71.15,January,1,10,Normal,Wednesday,0
+732-67-5346,Alex,Yangon,Normal,Male,Food and beverages,13.79,5,3.4475,72.3975,11/01/2019,-04:53:00,Credit card,68.95,4.761904762,3.4475,8,68.95,November,11,19,Normal,Friday,0
+151-33-7434,Cairo,Mandalay,Normal,Female,Food and beverages,67.77,1,3.3885,71.1585,04/02/2019,-03:17:00,Credit card,67.77,4.761904762,3.3885,6,67.77,April,4,20,Normal,Tuesday,0
+471-06-8611,Giza,Naypyitaw,Normal,Female,Food and beverages,52.42,1,2.621,55.041,06/02/2019,-13:38:00,Credit card,52.42,4.761904762,2.621,6,52.42,June,6,10,Normal,Sunday,1
+651-96-5970,Alex,Yangon,Normal,Male,Fashion accessories,46.41,1,2.3205,48.7305,03/03/2019,-03:54:00,Credit card,46.41,4.761904762,2.3205,4,46.41,March,3,20,Normal,Sunday,1
+470-31-3286,Cairo,Mandalay,Normal,Male,Health and beauty,14.82,3,2.223,46.683,01/03/2019,-12:30:00,Credit card,44.46,4.761904762,2.223,9,44.46,January,1,11,Normal,Thursday,0
+573-10-3877,Cairo,Mandalay,Member,Male,Health and beauty,39.01,1,1.9505,40.9605,12/03/2019,-07:14:00,Credit card,39.01,4.761904762,1.9505,5,39.01,December,12,16,Normal,Tuesday,0
+523-38-0215,Giza,Naypyitaw,Normal,Male,Home and lifestyle,37,1,1.85,38.85,06/03/2019,-10:31:00,Credit card,37,4.761904762,1.85,8,37,June,6,13,Normal,Monday,0
+545-46-3100,Cairo,Mandalay,Member,Female,Electronic accessories,10.59,3,1.5885,33.3585,12/03/2019,-10:08:00,Credit card,31.77,4.761904762,1.5885,9,31.77,December,12,13,Normal,Tuesday,0
+307-04-2070,Alex,Yangon,Member,Female,Fashion accessories,30.62,1,1.531,32.151,05/02/2019,-09:46:00,Credit card,30.62,4.761904762,1.531,4,30.62,May,5,14,Normal,Thursday,0
+421-95-9805,Alex,Yangon,Normal,Female,Electronic accessories,28.96,1,1.448,30.408,07/02/2019,-13:42:00,Credit card,28.96,4.761904762,1.448,6,28.96,July,7,10,Normal,Tuesday,0
+883-17-4236,Giza,Naypyitaw,Normal,Female,Sports and travel,14.39,2,1.439,30.219,02/03/2019,-04:16:00,Credit card,28.78,4.761904762,1.439,7,28.78,February,2,19,Normal,Sunday,1
+296-11-7041,Cairo,Mandalay,Member,Female,Health and beauty,27.07,1,1.3535,28.4235,12/01/2019,-03:53:00,Credit card,27.07,4.761904762,1.3535,5,27.07,December,12,20,Normal,Sunday,1
+156-20-0370,Cairo,Mandalay,Normal,Female,Electronic accessories,25.45,1,1.2725,26.7225,10/03/2019,-05:50:00,Credit card,25.45,4.761904762,1.2725,5,25.45,October,10,18,Normal,Thursday,0
+687-47-8271,Alex,Yangon,Normal,Male,Fashion accessories,98.98,10,49.49,1039.29,08/02/2019,-07:40:00,Credit card,989.8,4.761904762,49.49,9,989.8,August,8,16,High,Friday,0
+751-41-9720,Giza,Naypyitaw,Normal,Male,Home and lifestyle,97.5,10,48.75,1023.75,12/01/2019,-07:42:00,Ewallet,975,4.761904762,48.75,8,975,December,12,16,High,Sunday,1
+866-99-7614,Giza,Naypyitaw,Normal,Male,Food and beverages,89.2,10,44.6,936.6,11/02/2019,-08:18:00,Credit card,892,4.761904762,44.6,4,892,November,11,15,High,Saturday,1
+450-42-3339,Giza,Naypyitaw,Normal,Male,Health and beauty,84.61,10,42.305,888.405,09/02/2019,-05:02:00,Credit card,846.1,4.761904762,42.305,9,846.1,September,9,18,High,Monday,0
+607-65-2441,Giza,Naypyitaw,Member,Male,Health and beauty,81.95,10,40.975,860.475,10/03/2019,-11:21:00,Credit card,819.5,4.761904762,40.975,6,819.5,October,10,12,High,Thursday,0
+533-33-5337,Cairo,Mandalay,Normal,Male,Electronic accessories,79.39,10,39.695,833.595,07/02/2019,-03:36:00,Cash,793.9,4.761904762,39.695,6,793.9,July,7,20,High,Tuesday,0
+549-03-9315,Cairo,Mandalay,Normal,Male,Fashion accessories,94.87,8,37.948,796.908,12/02/2019,-11:02:00,Ewallet,758.96,4.761904762,37.948,9,758.96,December,12,12,High,Monday,0
+376-02-8238,Cairo,Mandalay,Normal,Male,Home and lifestyle,93.87,8,37.548,788.508,02/02/2019,-05:18:00,Credit card,750.96,4.761904762,37.548,8,750.96,February,2,18,High,Saturday,1
+197-77-7132,Cairo,Mandalay,Member,Male,Electronic accessories,91.56,8,36.624,769.104,12/01/2019,-05:38:00,Ewallet,732.48,4.761904762,36.624,6,732.48,December,12,18,High,Sunday,1
+742-04-5161,Alex,Yangon,Member,Male,Home and lifestyle,72.78,10,36.39,764.19,03/02/2019,-06:36:00,Cash,727.8,4.761904762,36.39,7,727.8,March,3,17,High,Saturday,1
+729-06-2010,Cairo,Mandalay,Member,Male,Health and beauty,80.47,9,36.2115,760.4415,06/01/2019,-12:42:00,Cash,724.23,4.761904762,36.2115,9,724.23,June,6,11,High,Saturday,1
+174-64-0215,Cairo,Mandalay,Normal,Male,Sports and travel,69.74,10,34.87,732.27,05/03/2019,-06:11:00,Credit card,697.4,4.761904762,34.87,9,697.4,May,5,17,High,Friday,0
+189-40-5216,Giza,Naypyitaw,Normal,Male,Electronic accessories,96.37,7,33.7295,708.3195,09/01/2019,-12:20:00,Cash,674.59,4.761904762,33.7295,6,674.59,September,9,11,High,Sunday,1
+443-59-0061,Alex,Yangon,Member,Male,Food and beverages,67.45,10,33.725,708.225,03/02/2019,-12:35:00,Ewallet,674.5,4.761904762,33.725,4,674.5,March,3,11,High,Saturday,1
+616-87-0016,Cairo,Mandalay,Normal,Male,Fashion accessories,95.54,7,33.439,702.219,09/03/2019,-09:24:00,Credit card,668.78,4.761904762,33.439,10,668.78,September,9,14,High,Tuesday,0
+457-13-1708,Cairo,Mandalay,Member,Male,Fashion accessories,65.23,10,32.615,684.915,08/01/2019,-04:53:00,Credit card,652.3,4.761904762,32.615,5,652.3,August,8,19,High,Thursday,0
+305-18-3552,Cairo,Mandalay,Member,Male,Home and lifestyle,60.38,10,30.19,633.99,12/02/2019,-07:41:00,Cash,603.8,4.761904762,30.19,6,603.8,December,12,16,High,Monday,0
+725-54-0677,Giza,Naypyitaw,Member,Male,Health and beauty,85.6,7,29.96,629.16,02/03/2019,-10:10:00,Cash,599.2,4.761904762,29.96,5,599.2,February,2,13,High,Sunday,1
+667-92-0055,Alex,Yangon,Member,Male,Health and beauty,99.83,6,29.949,628.929,04/03/2019,-08:58:00,Ewallet,598.98,4.761904762,29.949,8,598.98,April,4,15,High,Wednesday,0
+648-94-3045,Giza,Naypyitaw,Normal,Male,Health and beauty,58.95,10,29.475,618.975,07/02/2019,-09:33:00,Ewallet,589.5,4.761904762,29.475,8,589.5,July,7,14,High,Tuesday,0
+262-47-2794,Cairo,Mandalay,Member,Male,Home and lifestyle,71.86,8,28.744,603.624,06/03/2019,-08:53:00,Credit card,574.88,4.761904762,28.744,6,574.88,June,6,15,High,Monday,0
+339-96-8318,Cairo,Mandalay,Member,Male,Fashion accessories,81.31,7,28.4585,597.6285,01/03/2019,-04:11:00,Ewallet,569.17,4.761904762,28.4585,6,569.17,January,1,19,High,Thursday,0
+541-48-8554,Alex,Yangon,Normal,Male,Sports and travel,60.95,9,27.4275,575.9775,07/01/2019,-11:52:00,Credit card,548.55,4.761904762,27.4275,6,548.55,July,7,12,High,Monday,0
+541-08-3113,Giza,Naypyitaw,Normal,Male,Food and beverages,65.97,8,26.388,554.148,02/02/2019,-03:31:00,Cash,527.76,4.761904762,26.388,8,527.76,February,2,20,High,Saturday,1
+404-91-5964,Alex,Yangon,Normal,Male,Electronic accessories,74.58,7,26.103,548.163,04/02/2019,-07:51:00,Credit card,522.06,4.761904762,26.103,9,522.06,April,4,16,High,Tuesday,0
+157-13-5295,Alex,Yangon,Member,Male,Health and beauty,51.94,10,25.97,545.37,09/03/2019,-05:36:00,Ewallet,519.4,4.761904762,25.97,6,519.4,September,9,18,High,Tuesday,0
+815-11-1168,Alex,Yangon,Member,Male,Food and beverages,99.78,5,24.945,523.845,09/03/2019,-04:51:00,Cash,498.9,4.761904762,24.945,5,498.9,September,9,19,High,Tuesday,0
+552-44-5977,Cairo,Mandalay,Member,Male,Health and beauty,62,8,24.8,520.8,03/01/2019,-04:52:00,Credit card,496,4.761904762,24.8,6,496,March,3,19,High,Friday,0
+105-31-1824,Alex,Yangon,Member,Male,Sports and travel,69.52,7,24.332,510.972,01/02/2019,-08:50:00,Credit card,486.64,4.761904762,24.332,8,486.64,January,1,15,High,Wednesday,0
+689-05-1884,Alex,Yangon,Member,Male,Health and beauty,48.63,10,24.315,510.615,04/03/2019,-11:16:00,Cash,486.3,4.761904762,24.315,9,486.3,April,4,12,High,Wednesday,0
+303-96-2227,Cairo,Mandalay,Normal,Female,Home and lifestyle,97.38,10,48.69,1022.49,02/03/2019,-06:44:00,Ewallet,973.8,4.761904762,48.69,4,973.8,February,2,17,High,Sunday,1
+271-88-8734,Giza,Naypyitaw,Member,Female,Fashion accessories,97.21,10,48.605,1020.705,08/02/2019,-11:00:00,Credit card,972.1,4.761904762,48.605,9,972.1,August,8,13,High,Friday,0
+554-42-2417,Giza,Naypyitaw,Normal,Female,Sports and travel,95.44,10,47.72,1002.12,09/01/2019,-10:15:00,Cash,954.4,4.761904762,47.72,5,954.4,September,9,13,High,Sunday,1
+325-77-6186,Alex,Yangon,Member,Female,Home and lifestyle,90.65,10,45.325,951.825,08/03/2019,-13:07:00,Ewallet,906.5,4.761904762,45.325,7,906.5,August,8,10,High,Saturday,1
+219-22-9386,Cairo,Mandalay,Member,Female,Sports and travel,99.96,9,44.982,944.622,09/03/2019,-06:34:00,Credit card,899.64,4.761904762,44.982,4,899.64,September,9,17,High,Tuesday,0
+817-69-8206,Cairo,Mandalay,Normal,Female,Electronic accessories,99.73,9,44.8785,942.4485,02/03/2019,-04:18:00,Credit card,897.57,4.761904762,44.8785,6,897.57,February,2,19,High,Sunday,1
+393-65-2792,Giza,Naypyitaw,Member,Female,Food and beverages,89.48,10,44.74,939.54,06/01/2019,-11:14:00,Credit card,894.8,4.761904762,44.74,10,894.8,June,6,12,High,Saturday,1
+277-35-5865,Giza,Naypyitaw,Member,Female,Food and beverages,98.97,9,44.5365,935.2665,09/03/2019,-12:37:00,Cash,890.73,4.761904762,44.5365,7,890.73,September,9,11,High,Tuesday,0
+704-48-3927,Alex,Yangon,Member,Female,Electronic accessories,88.67,10,44.335,931.035,12/01/2019,-09:10:00,Ewallet,886.7,4.761904762,44.335,7,886.7,December,12,14,High,Sunday,1
+641-51-2661,Giza,Naypyitaw,Member,Female,Food and beverages,87.1,10,43.55,914.55,12/02/2019,-09:15:00,Credit card,871,4.761904762,43.55,10,871,December,12,14,High,Monday,0
+746-04-1077,Cairo,Mandalay,Member,Female,Food and beverages,84.63,10,42.315,888.615,01/01/2019,-12:24:00,Credit card,846.3,4.761904762,42.315,9,846.3,January,1,11,High,Tuesday,0
+852-62-7105,Cairo,Mandalay,Normal,Female,Fashion accessories,83.25,10,41.625,874.125,12/01/2019,-12:35:00,Credit card,832.5,4.761904762,41.625,4,832.5,December,12,11,High,Sunday,1
+861-77-0145,Giza,Naypyitaw,Member,Female,Electronic accessories,81.97,10,40.985,860.685,03/03/2019,-09:30:00,Cash,819.7,4.761904762,40.985,9,819.7,March,3,14,High,Sunday,1
+549-84-7482,Cairo,Mandalay,Member,Female,Sports and travel,90.28,9,40.626,853.146,08/02/2019,-12:45:00,Ewallet,812.52,4.761904762,40.626,7,812.52,August,8,11,High,Friday,0
+640-48-5028,Cairo,Mandalay,Member,Female,Home and lifestyle,88.39,9,39.7755,835.2855,02/03/2019,-11:20:00,Cash,795.51,4.761904762,39.7755,6,795.51,February,2,12,High,Sunday,1
+228-96-1411,Giza,Naypyitaw,Member,Female,Food and beverages,98.7,8,39.48,829.08,04/03/2019,-03:21:00,Cash,789.6,4.761904762,39.48,8,789.6,April,4,20,High,Wednesday,0
+829-49-1914,Giza,Naypyitaw,Member,Female,Food and beverages,78.31,10,39.155,822.255,05/03/2019,-07:36:00,Ewallet,783.1,4.761904762,39.155,7,783.1,May,5,16,High,Friday,0
+227-07-4446,Giza,Naypyitaw,Member,Female,Electronic accessories,78.13,10,39.065,820.365,10/02/2019,-03:09:00,Cash,781.3,4.761904762,39.065,4,781.3,October,10,20,High,Wednesday,0
+652-43-6591,Alex,Yangon,Normal,Female,Fashion accessories,97.29,8,38.916,817.236,09/03/2019,-10:42:00,Credit card,778.32,4.761904762,38.916,6,778.32,September,9,13,High,Tuesday,0
+842-40-8179,Cairo,Mandalay,Member,Female,Food and beverages,77.2,10,38.6,810.6,11/02/2019,-13:22:00,Credit card,772,4.761904762,38.6,6,772,November,11,10,High,Saturday,1
+593-14-4239,Cairo,Mandalay,Normal,Female,Home and lifestyle,95.46,8,38.184,801.864,05/03/2019,-04:20:00,Ewallet,763.68,4.761904762,38.184,5,763.68,May,5,19,High,Friday,0
+418-02-5978,Cairo,Mandalay,Normal,Female,Health and beauty,84.09,9,37.8405,794.6505,11/02/2019,-13:06:00,Cash,756.81,4.761904762,37.8405,8,756.81,November,11,10,High,Saturday,1
+305-14-0245,Cairo,Mandalay,Member,Female,Home and lifestyle,94.49,8,37.796,793.716,03/03/2019,-05:00:00,Ewallet,755.92,4.761904762,37.796,8,755.92,March,3,19,High,Sunday,1
+571-94-0759,Cairo,Mandalay,Member,Female,Food and beverages,74.6,10,37.3,783.3,08/01/2019,-03:05:00,Cash,746,4.761904762,37.3,10,746,August,8,20,High,Thursday,0
+453-33-6436,Alex,Yangon,Normal,Female,Home and lifestyle,93.12,8,37.248,782.208,07/02/2019,-13:51:00,Cash,744.96,4.761904762,37.248,7,744.96,July,7,10,High,Tuesday,0
+416-17-9926,Alex,Yangon,Member,Female,Electronic accessories,74.22,10,37.11,779.31,01/01/2019,-09:18:00,Credit card,742.2,4.761904762,37.11,4,742.2,January,1,14,High,Tuesday,0
+234-03-4040,Cairo,Mandalay,Member,Female,Food and beverages,73.05,10,36.525,767.025,03/03/2019,-11:35:00,Credit card,730.5,4.761904762,36.525,9,730.5,March,3,12,High,Sunday,1
+237-01-6122,Giza,Naypyitaw,Member,Female,Home and lifestyle,80.79,9,36.3555,763.4655,01/02/2019,-03:29:00,Credit card,727.11,4.761904762,36.3555,10,727.11,January,1,20,High,Wednesday,0
+635-40-6220,Alex,Yangon,Member,Female,Health and beauty,89.6,8,35.84,752.64,07/02/2019,-12:32:00,Ewallet,716.8,4.761904762,35.84,7,716.8,July,7,11,High,Tuesday,0
+189-98-2939,Giza,Naypyitaw,Member,Female,Fashion accessories,78.55,9,35.3475,742.2975,01/03/2019,-10:38:00,Cash,706.95,4.761904762,35.3475,7,706.95,January,1,13,High,Thursday,0
+627-95-3243,Cairo,Mandalay,Member,Female,Home and lifestyle,77.68,9,34.956,734.076,04/02/2019,-10:39:00,Ewallet,699.12,4.761904762,34.956,10,699.12,April,4,13,High,Tuesday,0
+253-12-6086,Alex,Yangon,Member,Female,Sports and travel,98.4,7,34.44,723.24,12/03/2019,-11:17:00,Credit card,688.8,4.761904762,34.44,9,688.8,December,12,12,High,Tuesday,0
+338-65-2210,Giza,Naypyitaw,Member,Female,Health and beauty,68.6,10,34.3,720.3,05/02/2019,-04:03:00,Cash,686,4.761904762,34.3,9,686,May,5,19,High,Thursday,0
+640-49-2076,Cairo,Mandalay,Member,Female,Sports and travel,83.78,8,33.512,703.752,10/01/2019,-09:11:00,Cash,670.24,4.761904762,33.512,5,670.24,October,10,14,High,Tuesday,0
+430-60-3493,Alex,Yangon,Member,Female,Home and lifestyle,94.88,7,33.208,697.368,03/02/2019,-09:22:00,Cash,664.16,4.761904762,33.208,4,664.16,March,3,14,High,Saturday,1
+489-82-1237,Alex,Yangon,Normal,Female,Electronic accessories,93.88,7,32.858,690.018,05/01/2019,-12:09:00,Credit card,657.16,4.761904762,32.858,7,657.16,May,5,11,High,Wednesday,0
+845-94-6841,Giza,Naypyitaw,Member,Female,Food and beverages,72.88,9,32.796,688.716,08/01/2019,-04:22:00,Cash,655.92,4.761904762,32.796,4,655.92,August,8,19,High,Thursday,0
+668-90-8900,Alex,Yangon,Member,Female,Home and lifestyle,93.69,7,32.7915,688.6215,10/03/2019,-05:16:00,Credit card,655.83,4.761904762,32.7915,4,655.83,October,10,18,High,Thursday,0
+326-78-5178,Giza,Naypyitaw,Member,Female,Food and beverages,91.4,7,31.99,671.79,03/02/2019,-13:41:00,Cash,639.8,4.761904762,31.99,10,639.8,March,3,10,High,Saturday,1
+796-12-2025,Giza,Naypyitaw,Member,Female,Fashion accessories,62.12,10,31.06,652.26,11/02/2019,-07:41:00,Cash,621.2,4.761904762,31.06,6,621.2,November,11,16,High,Saturday,1
+373-73-7910,Alex,Yangon,Member,Female,Sports and travel,86.31,7,30.2085,634.3785,08/02/2019,-13:23:00,Ewallet,604.17,4.761904762,30.2085,5,604.17,August,8,10,High,Friday,0
+672-51-8681,Giza,Naypyitaw,Member,Female,Electronic accessories,66.65,9,29.9925,629.8425,04/01/2019,-05:41:00,Credit card,599.85,4.761904762,29.9925,10,599.85,April,4,18,High,Monday,0
+651-88-7328,Alex,Yangon,Normal,Female,Fashion accessories,65.74,9,29.583,621.243,01/01/2019,-10:05:00,Cash,591.66,4.761904762,29.583,8,591.66,January,1,13,High,Tuesday,0
+109-28-2512,Cairo,Mandalay,Member,Female,Fashion accessories,97.61,6,29.283,614.943,07/01/2019,-08:59:00,Ewallet,585.66,4.761904762,29.283,10,585.66,July,7,15,High,Monday,0
+887-42-0517,Giza,Naypyitaw,Normal,Female,Sports and travel,83.14,7,29.099,611.079,10/01/2019,-13:29:00,Credit card,581.98,4.761904762,29.099,7,581.98,October,10,10,High,Tuesday,0
+730-50-9884,Giza,Naypyitaw,Member,Female,Sports and travel,83.06,7,29.071,610.491,05/03/2019,-09:29:00,Ewallet,581.42,4.761904762,29.071,4,581.42,May,5,14,High,Friday,0
+152-08-9985,Cairo,Mandalay,Member,Female,Health and beauty,64.36,9,28.962,608.202,12/03/2019,-11:51:00,Credit card,579.24,4.761904762,28.962,9,579.24,December,12,12,High,Tuesday,0
+406-46-7107,Alex,Yangon,Normal,Female,Home and lifestyle,96.52,6,28.956,608.076,11/01/2019,-12:08:00,Cash,579.12,4.761904762,28.956,4,579.12,November,11,11,High,Friday,0
+241-11-2261,Cairo,Mandalay,Normal,Female,Fashion accessories,79.86,7,27.951,586.971,10/01/2019,-13:27:00,Credit card,559.02,4.761904762,27.951,6,559.02,October,10,10,High,Tuesday,0
+802-70-5316,Alex,Yangon,Member,Female,Sports and travel,92.13,6,27.639,580.419,06/03/2019,-03:26:00,Cash,552.78,4.761904762,27.639,8,552.78,June,6,20,High,Monday,0
+433-08-7822,Giza,Naypyitaw,Normal,Female,Health and beauty,78.89,7,27.6115,579.8415,05/01/2019,-04:12:00,Ewallet,552.23,4.761904762,27.6115,8,552.23,May,5,19,High,Wednesday,0
+663-86-9076,Giza,Naypyitaw,Member,Female,Food and beverages,68.54,8,27.416,575.736,08/01/2019,-08:03:00,Ewallet,548.32,4.761904762,27.416,8,548.32,August,8,15,High,Thursday,0
+878-30-2331,Giza,Naypyitaw,Member,Female,Sports and travel,54.55,10,27.275,572.775,02/03/2019,-12:38:00,Credit card,545.5,4.761904762,27.275,7,545.5,February,2,11,High,Sunday,1
+827-44-5872,Cairo,Mandalay,Member,Female,Food and beverages,54.36,10,27.18,570.78,07/02/2019,-12:32:00,Credit card,543.6,4.761904762,27.18,6,543.6,July,7,11,High,Tuesday,0
+358-88-9262,Giza,Naypyitaw,Member,Female,Food and beverages,87.48,6,26.244,551.124,01/02/2019,-05:17:00,Ewallet,524.88,4.761904762,26.244,5,524.88,January,1,18,High,Wednesday,0
+210-57-1719,Cairo,Mandalay,Normal,Female,Health and beauty,58.24,9,26.208,550.368,05/02/2019,-11:26:00,Cash,524.16,4.761904762,26.208,10,524.16,May,5,12,High,Thursday,0
+750-67-8428,Alex,Yangon,Member,Female,Health and beauty,74.69,7,26.1415,548.9715,05/01/2019,-10:52:00,Ewallet,522.83,4.761904762,26.1415,9,522.83,May,5,13,High,Wednesday,0
+308-47-4913,Alex,Yangon,Member,Female,Sports and travel,52.26,10,26.13,548.73,09/03/2019,-11:15:00,Credit card,522.6,4.761904762,26.13,6,522.6,September,9,12,High,Tuesday,0
+408-26-9866,Giza,Naypyitaw,Normal,Female,Sports and travel,73.98,7,25.893,543.753,02/03/2019,-07:18:00,Ewallet,517.86,4.761904762,25.893,4,517.86,February,2,16,High,Sunday,1
+196-01-2849,Giza,Naypyitaw,Member,Female,Fashion accessories,73.38,7,25.683,539.343,10/02/2019,-10:04:00,Cash,513.66,4.761904762,25.683,10,513.66,October,10,13,High,Wednesday,0
+721-86-6247,Alex,Yangon,Normal,Female,Home and lifestyle,63.42,8,25.368,532.728,11/03/2019,-11:05:00,Ewallet,507.36,4.761904762,25.368,7,507.36,November,11,12,High,Sunday,1
+733-01-9107,Cairo,Mandalay,Member,Female,Home and lifestyle,82.7,6,24.81,521.01,05/03/2019,-05:46:00,Cash,496.2,4.761904762,24.81,7,496.2,May,5,18,High,Friday,0
+347-34-2234,Cairo,Mandalay,Member,Female,Sports and travel,55.07,9,24.7815,520.4115,03/02/2019,-10:20:00,Ewallet,495.63,4.761904762,24.7815,10,495.63,March,3,13,High,Saturday,1
+718-57-9773,Giza,Naypyitaw,Normal,Female,Sports and travel,49.33,10,24.665,517.965,03/02/2019,-07:20:00,Credit card,493.3,4.761904762,24.665,9,493.3,March,3,16,High,Saturday,1
+483-71-1164,Giza,Naypyitaw,Normal,Female,Health and beauty,81.3,6,24.39,512.19,08/03/2019,-07:17:00,Ewallet,487.8,4.761904762,24.39,5,487.8,August,8,16,High,Saturday,1
+626-43-7888,Giza,Naypyitaw,Normal,Female,Fashion accessories,60.41,8,24.164,507.444,07/02/2019,-11:37:00,Ewallet,483.28,4.761904762,24.164,10,483.28,July,7,12,High,Tuesday,0
+656-95-9349,Alex,Yangon,Member,Female,Health and beauty,68.93,7,24.1255,506.6355,11/03/2019,-12:57:00,Credit card,482.51,4.761904762,24.1255,5,482.51,November,11,11,High,Sunday,1
