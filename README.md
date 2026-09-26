@@ -1,4 +1,4 @@
-🛒 Supermarket Sales & Inventory Analysis (SQL | Pandas | Power BI)
+🛒 Supermarket Sales & Inventory Analytics Dashboard (SQL | Pandas | Power BI)
 =========================================================================
 
 
